@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"300 kHz\", \"page\": \"Metal Detector, Purpose and Main Data\"}",
+ "found": true,
+ "answer": "300 kHz",
+ "pages": "all",
+ "model": "claude-sonnet-5-5",
+ "seconds": 10.4,
+ "dollars": 0.011968900000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 844,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 41
+ }
+}

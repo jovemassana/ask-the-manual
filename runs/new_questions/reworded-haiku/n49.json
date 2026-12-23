@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-haiku-5-5",
+ "seconds": 13.6,
+ "dollars": 0.0008045,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3628,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 157
+ },
+ "searches": [
+  "Conveyor 3 maximum starts per hour",
+  "Conveyor 3 max starts/hr limit",
+  "Conveyor 3 motor max cycle starts per hour"
+ ],
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Compressor 1, Starting the Compressor",
+  "Conveyor 1, Belt Tension, Tracking and Limits",
+  "Conveyor 1, Daily Check",
+  "Compressor 2, Settings and Limits",
+  "Conveyor 3, Purpose and Main Data"
+ ]
+}

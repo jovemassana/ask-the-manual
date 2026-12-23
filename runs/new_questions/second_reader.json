@@ -1,0 +1,165 @@
+{
+ "n01": {
+  "140 °C winding temperature": "right",
+  "170 °C": "wrong",
+  "140 °C": "right"
+ },
+ "n02": {
+  "ISO VG 220": "right",
+  "synthetic PAO gear oil ISO VG 220": "right"
+ },
+ "n03": {
+  "FS-1090": "right"
+ },
+ "n04": {
+  "at least 1.2 m diameter": "right",
+  "1.2 m": "right"
+ },
+ "n05": {
+  "Hydraulic oil ISO VG 46": "right",
+  "hydraulic oil ISO VG 46": "right",
+  "ISO VG 46": "right"
+ },
+ "n06": {
+  "20 kg": "right"
+ },
+ "n07": {
+  "5 bar": "right",
+  "no more than 5 bar": "right",
+  "6 bar": "wrong"
+ },
+ "n08": {
+  "Turn stored rollers by hand every 3 months": "right",
+  "every 3 months": "right",
+  "Every 3 months": "right"
+ },
+ "n09": {
+  "0.25 L": "right",
+  "0.25 L of food-grade synthetic polyglycol gear oil, ISO VG 220": "right"
+ },
+ "n10": {
+  "Do not run above 90 packs per minute with packs longer than 200 mm": "right",
+  "90 packs per minute": "right"
+ },
+ "n11": {
+  "Synthetic gear oil, ISO VG 220, food-grade H1 synthetic gear oil": "right",
+  "synthetic gear oil ISO VG 220, 1.2 L": "right",
+  "synthetic gear oil ISO VG 220": "right"
+ },
+ "n12": {
+  "at least 100 mm diameter": "right",
+  "100 mm": "right"
+ },
+ "n13": {
+  "10 mm": "right",
+  "within 10 mm": "right",
+  "within 10 mm of its centre line": "right"
+ },
+ "n14": {
+  "4 bar": "right"
+ },
+ "n15": {
+  "CT2-1045": "right"
+ },
+ "n16": {
+  "120 N·m": "right"
+ },
+ "n17": {
+  "0.4 mm": "right"
+ },
+ "n18": {
+  "ISO VG 320": "right"
+ },
+ "n19": {
+  "E03": "right"
+ },
+ "n20": {
+  "5 s": "right"
+ },
+ "n21": {
+  "20 kg": "right",
+  "20 kg test weight": "right"
+ },
+ "n22": {
+  "120 s": "right"
+ },
+ "n23": {
+  "O1-SCR-210": "right"
+ },
+ "n24": {
+  "60 °C": "right"
+ },
+ "n25": {
+  "below 80 °C": "right"
+ },
+ "n26": {
+  "E42, blower motor trip": "right",
+  "E42": "right"
+ },
+ "n27": {
+  "C1-LAG-320": "right"
+ },
+ "n28": {
+  "below 40 °C": "right",
+  "40 °C": "right"
+ },
+ "n29": {
+  "The side guide gap must be 3 mm on each side.": "right",
+  "2 mm": "wrong",
+  "3 mm on each side": "right"
+ },
+ "n30": {
+  "A444 Drive overtemperature.": "right",
+  "A444": "right"
+ },
+ "n31": {
+  "Wait 3 minutes so that the servo drive DC bus can discharge.": "right",
+  "3 minutes": "right"
+ },
+ "n32": {
+  "W3-2610": "right"
+ },
+ "n33": {
+  "30 minutes": "right"
+ },
+ "n34": {
+  "E34": "right"
+ },
+ "n35": {
+  "no more than 50 °C": "right",
+  "50 °C": "right",
+  "warm water at no more than 50 °C": "right"
+ },
+ "n36": {
+  "5 minutes": "right"
+ },
+ "n37": {
+  "0.5 m/min": "right"
+ },
+ "n38": {
+  "A12": "right",
+  "Alarm A12": "right"
+ },
+ "n39": {
+  "5 min": "wrong",
+  "4 min": "right"
+ },
+ "n40": {
+  "10 min": "right"
+ },
+ "n41": {
+  "E101 Blank not picked.": "right",
+  "E101": "right",
+  "E101 Blank not picked": "right"
+ },
+ "n42": {
+  "PW-505": "right"
+ },
+ "n55": {
+  "18 kg/m²": "wrong",
+  "15 kg/m²": "wrong"
+ },
+ "n59": {
+  "Part number is not given for the thermostatic valve insert. The manual only says: \"If the oil stays hot with a clean cooler, replace the thermostatic valve insert.\"": "right"
+ }
+}

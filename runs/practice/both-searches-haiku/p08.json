@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-haiku-5-5",
+ "seconds": 9.0,
+ "dollars": 0.0005744999999999999,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2554,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 127
+ },
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Oven 2, Settings and Limits",
+  "Conveyor 3, Settings and Limits",
+  "Oven 2, Wear Parts",
+  "Oven 2, Daily Checks",
+  "Moulder 1, Settings and Limits"
+ ]
+}

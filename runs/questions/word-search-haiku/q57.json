@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"2,000 L receiver\", \"page\": \"Compressor 2, Purpose and Main Data\"}",
+ "found": true,
+ "answer": "2,000 L receiver",
+ "pages": [
+  "Compressor 2, Cleaning",
+  "Mixer 2, Purpose and Main Data",
+  "Chocolate Coater, Cleaning",
+  "Compressor 2, Purpose and Main Data",
+  "Carton Erector, Purpose and Main Data"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 10.8,
+ "dollars": 0.0006217000000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2670,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 175
+ }
+}

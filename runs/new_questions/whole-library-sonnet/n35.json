@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"50 °C\", \"page\": \"Moulder 1, Cleaning\"}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 12.6,
+ "dollars": 0.0119909,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 862,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 36
+ },
+ "found": true,
+ "answer": "50 °C",
+ "pages": "all"
+}

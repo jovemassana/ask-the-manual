@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"24 h\", \"page\": \"Carton Erector, Spare Parts and Storage\"}",
+ "found": true,
+ "answer": "24 h",
+ "pages": "all",
+ "model": "claude-haiku-5-5",
+ "seconds": 12.6,
+ "dollars": 0.0010130900000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 875,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 40
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"no more than 5 bar\", \"page\": \"Conveyor 1, Cleaning\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 19.5,
+ "dollars": 0.0008493000000000001,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3597,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 259
+ },
+ "searches": [
+  "Conveyor 1 clean water rinse maximum pressure",
+  "Conveyor 1 wash-down spray nozzle max PSI",
+  "Conveyor 1 cleaning water pressure limit bar"
+ ],
+ "found": true,
+ "answer": "no more than 5 bar",
+ "pages": [
+  "Conveyor 1, Cleaning",
+  "Conveyor 3, Cleaning",
+  "Conveyor 2, Cleaning",
+  "Compressor 1, Cleaning the Coolers and Cabinet",
+  "Moulder 1, Cleaning"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-haiku-5-5",
+ "seconds": 7.8,
+ "dollars": 0.0005823,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2723,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 75
+ },
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Compressor 1, Faults and Repairs",
+  "Moulder 2, Wear Parts",
+  "Conveyor 1, Wear Parts",
+  "Compressor 1, Oil and Lubrication",
+  "Cooling Tunnel 2, Wear Parts"
+ ]
+}

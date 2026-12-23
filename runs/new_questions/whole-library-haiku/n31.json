@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"3 minutes\", \"page\": \"Wrapper 2, Stopping and Making Safe\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 9.2,
+ "dollars": 0.00109319,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 893,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 193
+ },
+ "found": true,
+ "answer": "3 minutes",
+ "pages": "all"
+}

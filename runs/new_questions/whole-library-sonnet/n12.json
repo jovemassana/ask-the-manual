@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"100 mm\", \"page\": \"Metal Detector, Spare Parts and Storage\"}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 7.2,
+ "dollars": 0.0120289,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 859,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 41
+ },
+ "found": true,
+ "answer": "100 mm",
+ "pages": "all"
+}

@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Metal Detector, Stopping and Making Safe",
+  "Cooling Tunnel 2, Purpose and Main Data",
+  "Chocolate Coater, Stopping and Making Safe",
+  "Pallet Wrapper, Starting the Wrapper",
+  "Compressor 2, Starting the Compressor"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 7.8,
+ "dollars": 0.010436,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2588,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

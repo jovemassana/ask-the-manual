@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Conveyor 4, Settings and Limits",
+  "Conveyor 4, Monthly Care",
+  "Conveyor 3, Purpose and Main Data",
+  "Wrapper 3, Purpose and Main Data",
+  "Flour Sifter, Settings and Limits"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 18.9,
+ "dollars": 0.0006018000000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2598,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 164
+ }
+}

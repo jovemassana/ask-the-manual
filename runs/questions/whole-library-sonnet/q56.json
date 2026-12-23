@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"at least 150 mm from the fins\", \"page\": \"Compressor 1, Cleaning the Coolers and Cabinet\"}",
+ "found": true,
+ "answer": "at least 150 mm from the fins",
+ "pages": "all",
+ "model": "claude-sonnet-5-5",
+ "seconds": 8.8,
+ "dollars": 0.012242900000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 880,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 54
+ }
+}

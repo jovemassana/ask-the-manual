@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"5 bar\", \"page\": \"Conveyor 1, Cleaning\"}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 11.1,
+ "dollars": 0.011066,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2673,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 37
+ },
+ "found": true,
+ "answer": "5 bar",
+ "pages": [
+  "Conveyor 3, Cleaning",
+  "Compressor 1, Pressure and Temperature Settings",
+  "Conveyor 1, Belt Tension, Tracking and Limits",
+  "Conveyor 1, Cleaning",
+  "Compressor 2, Settings and Limits"
+ ]
+}

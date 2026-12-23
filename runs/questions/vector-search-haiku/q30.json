@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"2 s\", \"page\": \"Compressor 1, Monthly and Hourly Service\"}",
+ "found": true,
+ "answer": "2 s",
+ "pages": [
+  "Compressor 1, Monthly and Hourly Service",
+  "Compressor 1, Pressure and Temperature Settings",
+  "Compressor 2, Starting the Compressor",
+  "Compressor 1, Starting the Compressor",
+  "Compressor 1, Stopping and Making Safe"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 8.6,
+ "dollars": 0.0006001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2612,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 155
+ }
+}

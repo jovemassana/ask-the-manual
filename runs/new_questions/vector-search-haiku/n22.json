@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"120 s\", \"page\": \"Flour Sifter, Stopping and Making Safe\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 10.6,
+ "dollars": 0.0005984,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2526,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 186
+ },
+ "found": true,
+ "answer": "120 s",
+ "pages": [
+  "Flour Sifter, Stopping and Making Safe",
+  "Flour Sifter, Starting the Sifter",
+  "Flour Sifter, Spare Parts and Storage",
+  "Mixer 1, Stopping and Making Safe",
+  "Mixer 3, Stopping and Making Safe"
+ ]
+}

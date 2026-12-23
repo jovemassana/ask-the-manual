@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"3 minutes\", \"page\": \"Wrapper 2, Stopping and Making Safe\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 10.9,
+ "dollars": 0.0006011,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2477,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 211
+ },
+ "found": true,
+ "answer": "3 minutes",
+ "pages": [
+  "Conveyor 4, Stopping and Making Safe",
+  "Conveyor 2, Stopping and Making Safe",
+  "Conveyor 3, Stopping and Making Safe",
+  "Wrapper 2, Stopping and Making Safe",
+  "Carton Erector, Stopping and Making Safe"
+ ]
+}

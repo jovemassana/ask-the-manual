@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"3 mm on each side\", \"page\": \"Conveyor 3, Settings and Limits\"}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 7.6,
+ "dollars": 0.012046900000000003,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 861,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 42
+ },
+ "found": true,
+ "answer": "3 mm on each side",
+ "pages": "all"
+}

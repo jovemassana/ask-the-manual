@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 11.2,
+ "dollars": 0.010952,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2717,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ },
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Compressor 1, Monthly and Hourly Service",
+  "Compressor 1, Purpose and Main Data",
+  "Metal Detector, Faults and Repairs",
+  "Compressor 2, Wear Parts",
+  "Wrapper 2, Weekly and Monthly Care"
+ ]
+}

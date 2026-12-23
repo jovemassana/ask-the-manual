@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-haiku-5-5",
+ "seconds": 7.4,
+ "dollars": 0.000504,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2499,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ },
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Wrapper 2, Spare Parts and Storage",
+  "Wrapper 1, Spare Parts and Storage",
+  "Pallet Wrapper, Spare Parts and Storage",
+  "Conveyor 1, Spare Parts and Storage",
+  "Mixer 1, Spare Parts and Storage"
+ ]
+}

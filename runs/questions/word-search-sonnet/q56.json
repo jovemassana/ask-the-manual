@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"at least 150 mm\", \"page\": \"Compressor 1, Cleaning the Coolers and Cabinet\"}",
+ "found": true,
+ "answer": "at least 150 mm",
+ "pages": [
+  "Compressor 2, Weekly and Monthly Care",
+  "Compressor 2, Cleaning",
+  "Conveyor 4, Cleaning",
+  "Compressor 1, Cleaning the Coolers and Cabinet",
+  "Metal Detector, Spare Parts and Storage"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 8.3,
+ "dollars": 0.010596,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2523,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 50
+ }
+}

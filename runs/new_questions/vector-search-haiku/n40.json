@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"10 min\", \"page\": \"Compressor 2, Stopping and Making Safe\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 10.1,
+ "dollars": 0.0006083,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2568,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 189
+ },
+ "found": true,
+ "answer": "10 min",
+ "pages": [
+  "Compressor 2, Stopping and Making Safe",
+  "Compressor 2, Purpose and Main Data",
+  "Compressor 1, Stopping and Making Safe",
+  "Conveyor 4, Stopping and Making Safe",
+  "Wrapper 2, Stopping and Making Safe"
+ ]
+}

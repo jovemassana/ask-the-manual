@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"4 bar\", \"page\": \"Cooling Tunnel 1, Checks Before Start\"}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 7.9,
+ "dollars": 0.012052900000000002,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 860,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 43
+ },
+ "found": true,
+ "answer": "4 bar",
+ "pages": "all"
+}

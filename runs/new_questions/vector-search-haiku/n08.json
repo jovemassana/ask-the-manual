@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"Turn stored rollers by hand every 3 months\", \"page\": \"Conveyor 2, Spare Parts and Storage\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 6.8,
+ "dollars": 0.0005296,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2512,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 54
+ },
+ "found": true,
+ "answer": "Turn stored rollers by hand every 3 months",
+ "pages": [
+  "Conveyor 2, Spare Parts and Storage",
+  "Conveyor 4, Spare Parts and Storage",
+  "Conveyor 4, Monthly Care",
+  "Conveyor 1, Spare Parts and Storage",
+  "Conveyor 4, Lubrication"
+ ]
+}

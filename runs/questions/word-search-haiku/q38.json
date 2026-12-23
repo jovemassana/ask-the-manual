@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"Alarm A21, band drift\", \"page\": \"Oven 2, Faults and Repairs\"}",
+ "found": true,
+ "answer": "Alarm A21, band drift",
+ "pages": [
+  "Conveyor 2, Starting the Conveyor",
+  "Conveyor 2, Purpose and Main Data",
+  "Oven 2, Faults and Repairs",
+  "Cooling Tunnel 1, Starting the Tunnel",
+  "Oven 2, Settings and Limits"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 14.0,
+ "dollars": 0.0006268,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2538,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 238
+ }
+}

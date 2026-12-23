@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Mixer 1, Purpose and Main Data",
+  "Mixer 2, Settings and Limits",
+  "Mixer 2, Purpose and Main Data",
+  "Mixer 1, Settings and Limits",
+  "Mixer 3, Purpose and Main Data"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 8.2,
+ "dollars": 0.010828,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2686,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

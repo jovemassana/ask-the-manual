@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"I can't determine this from the information I have. Please provide the oven's specifications or manual.\", \"page\": \"\"}",
+ "found": true,
+ "answer": "I can't determine this from the information I have. Please provide the oven's specifications or manual.",
+ "pages": [],
+ "model": "claude-haiku-5-5",
+ "seconds": 12.7,
+ "dollars": 0.00021670000000000004,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 965,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 47
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": false, \"answer\": \"45 N·m (33 lbf·ft)\", \"page\": \"\"}",
+ "found": false,
+ "answer": "45 N·m (33 lbf·ft)",
+ "pages": [],
+ "model": "claude-haiku-5-5",
+ "seconds": 13.8,
+ "dollars": 0.0003293,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 978,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 267
+ }
+}

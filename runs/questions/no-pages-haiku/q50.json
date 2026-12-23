@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"Snug to the spec value on the fastener datasheet, roughly 8-10 N·m (about 70-90 in-lb) for typical M6 stainless fasteners, then check that the tunnel panel doesn't flex; avoid overtightening, which can crack the tunnel housing or strip threads.\", \"page\": \"\"}",
+ "found": true,
+ "answer": "Snug to the spec value on the fastener datasheet, roughly 8-10 N·m (about 70-90 in-lb) for typical M6 stainless fasteners, then check that the tunnel panel doesn't flex; avoid overtightening, which can crack the tunnel housing or strip threads.",
+ "pages": [],
+ "model": "claude-haiku-5-5",
+ "seconds": 10.0,
+ "dollars": 0.00025570000000000004,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 985,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 117
+ }
+}

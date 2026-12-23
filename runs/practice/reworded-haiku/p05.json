@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"W2-208\", \"page\": \"Wrapper 2, Wear Parts\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 18.3,
+ "dollars": 0.0008367,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3699,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 193
+ },
+ "searches": [
+  "serrated knife part number Wrapper 2",
+  "serrated blade P/N wrapper unit 2",
+  "bread knife serrated Wrapper 2 item number"
+ ],
+ "found": true,
+ "answer": "W2-208",
+ "pages": [
+  "Cooling Tunnel 2, Wear Parts",
+  "Wrapper 1, Wear Parts",
+  "Wrapper 2, Wear Parts",
+  "Wrapper 3, Wear Parts",
+  "Conveyor 1, Wear Parts"
+ ]
+}

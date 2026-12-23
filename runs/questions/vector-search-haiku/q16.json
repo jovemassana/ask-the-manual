@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"2 bar\", \"page\": \"Wrapper 1, Daily Checks\"}",
+ "found": true,
+ "answer": "2 bar",
+ "pages": [
+  "Wrapper 1, Starting the Wrapper",
+  "Wrapper 1, Daily Checks",
+  "Wrapper 1, Stopping and Making Safe",
+  "Wrapper 2, Weekly and Monthly Care",
+  "Wrapper 2, Faults and Repairs"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 9.6,
+ "dollars": 0.0005684,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2476,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 146
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"O1-SCR-210\", \"page\": \"Oven 1, Wear Parts\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 11.2,
+ "dollars": 0.0006994000000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2666,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 332
+ },
+ "found": true,
+ "answer": "O1-SCR-210",
+ "pages": [
+  "Oven 2, Wear Parts",
+  "Oven 3, Wear Parts",
+  "Oven 1, Wear Parts",
+  "Conveyor 2, Starting the Conveyor",
+  "Oven 1, Purpose and Main Data"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"1.4 L of ISO VG 220 synthetic gear oil\", \"page\": \"Chocolate Coater, Lubrication\"}",
+ "found": true,
+ "answer": "1.4 L of ISO VG 220 synthetic gear oil",
+ "pages": "all",
+ "model": "claude-sonnet-5-5",
+ "seconds": 8.9,
+ "dollars": 0.0121629,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 855,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 56
+ }
+}

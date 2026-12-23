@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"D-118\", \"page\": \"Compressor 2, Faults and Repairs\"}",
+ "found": true,
+ "answer": "D-118",
+ "pages": "all",
+ "model": "claude-sonnet-5-5",
+ "seconds": 10.5,
+ "dollars": 0.012018900000000002,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 864,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 38
+ }
+}

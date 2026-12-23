@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"5 s\", \"page\": \"Mixer 2, Starting the Mixer\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 9.4,
+ "dollars": 0.0011018900000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 889,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 212
+ },
+ "found": true,
+ "answer": "5 s",
+ "pages": "all"
+}

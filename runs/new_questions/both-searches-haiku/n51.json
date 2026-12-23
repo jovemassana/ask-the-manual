@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-haiku-5-5",
+ "seconds": 9.7,
+ "dollars": 0.0005689,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2571,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 109
+ },
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Conveyor 4, Purpose and Main Data",
+  "Compressor 1, Purpose and Main Data",
+  "Conveyor 4, Stopping and Making Safe",
+  "Conveyor 4, Lubrication",
+  "Conveyor 4, Settings and Limits"
+ ]
+}

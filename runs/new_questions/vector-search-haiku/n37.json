@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-haiku-5-5",
+ "seconds": 10.9,
+ "dollars": 0.0005812,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2570,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 134
+ },
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Cooling Tunnel 2, Settings and Limits",
+  "Cooling Tunnel 1, Purpose and Main Data",
+  "Oven 1, Zone Settings and Limits",
+  "Oven 3, Stopping and Making Safe",
+  "Oven 2, Stopping and Making Safe"
+ ]
+}

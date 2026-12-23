@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Conveyor 2, Starting the Conveyor",
+  "Conveyor 1, Spare Parts and Storage",
+  "Cooling Tunnel 1, Stopping and Making Safe",
+  "Conveyor 3, Daily Check",
+  "Chocolate Coater, Spare Parts and Storage"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 12.1,
+ "dollars": 0.0005626000000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2467,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 138
+ }
+}

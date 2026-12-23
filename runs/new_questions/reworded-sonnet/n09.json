@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"0.25 L\", \"page\": \"Conveyor 4, Lubrication\"}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 16.8,
+ "dollars": 0.015802,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3611,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 135
+ },
+ "searches": [
+  "Conveyor 4 servo gear motor lubricant capacity oil fill quantity litres",
+  "Conveyor 4 geared servomotor gearbox lubrication specifications oil volume",
+  "Conveyor 4 servo motor reducer oil change filling amount recommended lubricant"
+ ],
+ "found": true,
+ "answer": "0.25 L",
+ "pages": [
+  "Conveyor 3, Gearbox and Bearing Lubrication",
+  "Conveyor 4, Lubrication",
+  "Wrapper 3, Lubrication",
+  "Conveyor 1, Lubrication",
+  "Conveyor 2, Lubrication"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"C4-WP-022\", \"page\": \"Conveyor 4, Wear Parts\"}",
+ "found": true,
+ "answer": "C4-WP-022",
+ "pages": "all",
+ "model": "claude-sonnet-5-5",
+ "seconds": 11.1,
+ "dollars": 0.0119929,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 850,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 41
+ }
+}

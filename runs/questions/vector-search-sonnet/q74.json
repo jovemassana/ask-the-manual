@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Conveyor 4, Settings and Limits",
+  "Conveyor 4, Purpose and Main Data",
+  "Conveyor 2, Settings and Operating Limits",
+  "Conveyor 4, Spare Parts and Storage",
+  "Conveyor 3, Purpose and Main Data"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 12.2,
+ "dollars": 0.01022,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2534,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

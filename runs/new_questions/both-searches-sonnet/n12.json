@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"at least 100 mm diameter\", \"page\": \"Metal Detector, Spare Parts and Storage\"}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 9.2,
+ "dollars": 0.010338,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2466,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 47
+ },
+ "found": true,
+ "answer": "at least 100 mm diameter",
+ "pages": [
+  "Metal Detector, Spare Parts and Storage",
+  "Metal Detector, Purpose and Main Data",
+  "Cooling Tunnel 2, Spare Parts and Storage",
+  "Chocolate Coater, Spare Parts and Storage",
+  "Conveyor 1, Spare Parts and Storage"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-haiku-5-5",
+ "seconds": 10.8,
+ "dollars": 0.0008246,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3696,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 170
+ },
+ "searches": [
+  "Compressor 2 full load current",
+  "Compressor 2 rated load amps (RLA)",
+  "Compressor 2 maximum running current / FLA nameplate"
+ ],
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Compressor 1, Purpose and Main Data",
+  "Compressor 1, Pressure and Temperature Settings",
+  "Compressor 2, Starting the Compressor",
+  "Compressor 1, Faults and Repairs",
+  "Cooling Tunnel 1, Settings and Limits"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"120 s\", \"page\": \"Flour Sifter, Stopping and Making Safe\"}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 15.6,
+ "dollars": 0.015948,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3570,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 166
+ },
+ "searches": [
+  "Flour Sifter shutdown procedure run-on time of shakers after flour feed is stopped until sieve is empty",
+  "Flour Sifter end of production stop flour infeed keep vibrating sieve motor running to clear sieve of residual flour",
+  "Flour Sifter stopping sequence shut off flour supply delay before switching off shaker drive, sieve emptied"
+ ],
+ "found": true,
+ "answer": "120 s",
+ "pages": [
+  "Flour Sifter, Stopping and Making Safe",
+  "Flour Sifter, Starting the Sifter",
+  "Flour Sifter, Lubrication",
+  "Flour Sifter, Purpose and Main Data",
+  "Flour Sifter, Cleaning"
+ ]
+}

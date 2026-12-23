@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"6,500 gauss\", \"page\": \"Flour Sifter, Weekly and Monthly Care\"}",
+ "found": true,
+ "answer": "6,500 gauss",
+ "pages": [
+  "Flour Sifter, Purpose and Main Data",
+  "Flour Sifter, Starting the Sifter",
+  "Flour Sifter, Weekly and Monthly Care",
+  "Flour Sifter, Daily Checks",
+  "Flour Sifter, Wear Parts"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 10.8,
+ "dollars": 0.010811999999999999,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2587,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 46
+ }
+}

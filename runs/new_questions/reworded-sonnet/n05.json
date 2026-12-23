@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"hydraulic oil ISO VG 46\", \"page\": \"Oven 2, Lubrication\"}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 15.1,
+ "dollars": 0.016073999999999998,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3614,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 161
+ },
+ "searches": [
+  "Oven 2 oven band tensioner hydraulic power unit recommended hydraulic fluid grade ISO VG",
+  "Oven 2 band tension hydraulic pump unit lubricant specification oil type viscosity",
+  "Oven 2 conveyor belt tracking tensioning hydraulic system reservoir fill oil lubrication chart"
+ ],
+ "found": true,
+ "answer": "hydraulic oil ISO VG 46",
+ "pages": [
+  "Oven 2, Lubrication",
+  "Oven 3, Lubrication",
+  "Oven 1, Lubrication",
+  "Mixer 2, Lubrication",
+  "Oven 2, Stopping and Making Safe"
+ ]
+}

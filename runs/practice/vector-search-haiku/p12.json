@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Oven 3, Starting the Oven",
+  "Oven 3, Purpose and Main Data",
+  "Oven 1, Start-Up",
+  "Oven 2, Stopping and Making Safe",
+  "Oven 3, Stopping and Making Safe"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 6.7,
+ "dollars": 0.0004908,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2433,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

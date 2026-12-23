@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"food-grade synthetic gear oil of grade ISO VG 220\", \"page\": \"Moulder 2, Lubrication - Gearboxes\"}",
+ "found": true,
+ "answer": "food-grade synthetic gear oil of grade ISO VG 220",
+ "pages": [
+  "Moulder 2, Lubrication",
+  "Conveyor 4, Lubrication",
+  "Metal Detector, Lubrication",
+  "Mixer 2, Lubrication",
+  "Wrapper 3, Lubrication"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 11.7,
+ "dollars": 0.0005571,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2632,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 61
+ }
+}

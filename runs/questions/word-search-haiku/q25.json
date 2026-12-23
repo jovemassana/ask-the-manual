@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"M2-CS-0075\", \"page\": \"Moulder 2, Wear Parts\"}",
+ "found": true,
+ "answer": "M2-CS-0075",
+ "pages": [
+  "Moulder 2, Wear Parts",
+  "Moulder 2, Weekly and Monthly Care",
+  "Cooling Tunnel 2, Wear Parts",
+  "Conveyor 1, Wear Parts",
+  "Conveyor 2, Spare Parts and Storage"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 11.5,
+ "dollars": 0.0005453,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2623,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 41
+ }
+}

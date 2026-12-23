@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-haiku-5-5",
+ "seconds": 13.3,
+ "dollars": 0.0008627000000000001,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3729,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 233
+ },
+ "searches": [
+  "Mixer 1 bowl trunnion bearing maximum radial play",
+  "Mixer 1 bowl trunnion bushing max radial clearance",
+  "Mixer 1 bowl shaft trunnion journal bearing radial play limit"
+ ],
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Mixer 2, Weekly and Monthly Care",
+  "Mixer 1, Lubrication",
+  "Mixer 1, Weekly and Monthly Care",
+  "Mixer 2, Settings and Limits",
+  "Mixer 1, Purpose and Main Data"
+ ]
+}

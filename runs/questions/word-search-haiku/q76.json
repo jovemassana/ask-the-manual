@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Wrapper 3, Faults and Repairs",
+  "Carton Erector, Faults and Repairs",
+  "Wrapper 1, Settings and Operating Limits",
+  "Wrapper 1, Wear Parts",
+  "Carton Erector, Spare Parts and Storage"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 11.8,
+ "dollars": 0.0005739,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2571,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 119
+ }
+}

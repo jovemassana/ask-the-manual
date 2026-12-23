@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-haiku-5-5",
+ "seconds": 10.6,
+ "dollars": 0.0005879,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2676,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 105
+ },
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Conveyor 3, Purpose and Main Data",
+  "Conveyor 1, Belt Tension, Tracking and Limits",
+  "Conveyor 4, Settings and Limits",
+  "Wrapper 3, Purpose and Main Data",
+  "Conveyor 4, Purpose and Main Data"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"PW-118\", \"page\": \"Pallet Wrapper, Stopping and Making Safe\"}",
+ "found": true,
+ "answer": "PW-118",
+ "pages": "all",
+ "model": "claude-sonnet-5-5",
+ "seconds": 9.1,
+ "dollars": 0.0121109,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 872,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 44
+ }
+}

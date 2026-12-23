@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-haiku-5-5",
+ "seconds": 8.0,
+ "dollars": 0.000519,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2574,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ },
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Oven 3, Weekly and Monthly Care",
+  "Cooling Tunnel 2, Settings and Limits",
+  "Oven 3, Daily Checks",
+  "Oven 3, Starting the Oven",
+  "Conveyor 1, Belt Tension, Tracking and Limits"
+ ]
+}

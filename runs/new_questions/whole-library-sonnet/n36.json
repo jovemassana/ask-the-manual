@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"5 minutes\", \"page\": \"Moulder 2, Stopping and Making Safe\"}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 10.9,
+ "dollars": 0.012078900000000002,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 869,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 42
+ },
+ "found": true,
+ "answer": "5 minutes",
+ "pages": "all"
+}

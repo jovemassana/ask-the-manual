@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"85 N·m\", \"page\": \"Conveyor 2, Weekly and Monthly Care\"}",
+ "found": true,
+ "answer": "85 N·m",
+ "pages": "all",
+ "model": "claude-haiku-5-5",
+ "seconds": 13.2,
+ "dollars": 0.00112509,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 875,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 264
+ }
+}

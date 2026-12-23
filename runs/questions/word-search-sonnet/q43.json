@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Cooling Tunnel 1, Purpose and Main Data",
+  "Conveyor 3, Starting the Conveyor",
+  "Pallet Wrapper, Starting the Wrapper",
+  "Moulder 1, Spare Parts and Storage",
+  "Moulder 1, Purpose and Main Data"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 8.1,
+ "dollars": 0.010256000000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2543,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

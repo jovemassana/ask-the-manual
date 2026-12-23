@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"2 mm\", \"page\": \"Conveyor 3, Settings and Limits\"}",
+ "found": true,
+ "answer": "2 mm",
+ "pages": [
+  "Conveyor 3, Settings and Limits",
+  "Conveyor 3, Faults and Repairs",
+  "Conveyor 2, Faults and Repairs",
+  "Conveyor 2, Daily Checks",
+  "Wrapper 1, Starting the Wrapper"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 12.5,
+ "dollars": 0.0006228000000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2693,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 168
+ }
+}

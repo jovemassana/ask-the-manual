@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"120 N·m\", \"page\": \"Compressor 1, Drive Belts and Wear Parts\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 19.0,
+ "dollars": 0.0008819000000000001,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3715,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 277
+ },
+ "searches": [
+  "separator vessel cover bolts torque Compressor 1",
+  "separator vessel head stud nut tightening torque Compressor 1",
+  "Compressor 1 separator vessel lid fastener torque spec"
+ ],
+ "found": true,
+ "answer": "120 N·m",
+ "pages": [
+  "Compressor 1, Drive Belts and Wear Parts",
+  "Compressor 1, Stopping and Making Safe",
+  "Compressor 1, Purpose and Main Data",
+  "Compressor 1, Daily Checks",
+  "Compressor 1, Oil and Lubrication"
+ ]
+}

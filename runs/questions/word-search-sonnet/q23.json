@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"82 mm\", \"page\": \"Cooling Tunnel 1, Weekly and Monthly Care\"}",
+ "found": true,
+ "answer": "82 mm",
+ "pages": [
+  "Cooling Tunnel 1, Weekly and Monthly Care",
+  "Cooling Tunnel 1, Checks Before Start",
+  "Cooling Tunnel 1, Faults and Repairs",
+  "Cooling Tunnel 1, Lubrication",
+  "Conveyor 1, Faults and Repairs"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 10.1,
+ "dollars": 0.011114,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2660,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 47
+ }
+}

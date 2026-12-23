@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Moulder 2, Stopping and Making Safe",
+  "Conveyor 1, Wear Parts",
+  "Conveyor 1, Cleaning",
+  "Mixer 2, Daily Checks",
+  "Mixer 3, Stopping and Making Safe"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 7.7,
+ "dollars": 0.010368,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2571,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

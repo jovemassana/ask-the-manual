@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Wrapper 3, Lubrication",
+  "Conveyor 2, Starting the Conveyor",
+  "Oven 2, Lubrication",
+  "Flour Sifter, Settings and Limits",
+  "Conveyor 1, Belt Tension, Tracking and Limits"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 16.6,
+ "dollars": 0.010564,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2620,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

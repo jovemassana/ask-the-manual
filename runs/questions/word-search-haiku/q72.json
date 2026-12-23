@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Conveyor 4, Monthly Care",
+  "Mixer 1, Weekly and Monthly Care",
+  "Flour Sifter, Settings and Limits",
+  "Conveyor 3, Purpose and Main Data",
+  "Moulder 2, Weekly and Monthly Care"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 10.6,
+ "dollars": 0.0005763,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2603,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 111
+ }
+}

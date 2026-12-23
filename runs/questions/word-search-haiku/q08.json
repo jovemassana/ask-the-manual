@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"2 bar\", \"page\": \"Oven 3, Cleaning\"}",
+ "found": true,
+ "answer": "2 bar",
+ "pages": [
+  "Oven 3, Cleaning",
+  "Compressor 2, Weekly and Monthly Care",
+  "Conveyor 4, Cleaning",
+  "Compressor 1, Purpose and Main Data",
+  "Compressor 2, Cleaning"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 14.7,
+ "dollars": 0.0006261,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2577,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 221
+ }
+}

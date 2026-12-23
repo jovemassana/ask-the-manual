@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Flour Sifter, Settings and Limits",
+  "Moulder 1, Weekly and Monthly Care",
+  "Conveyor 1, Belt Tension, Tracking and Limits",
+  "Cooling Tunnel 2, Settings and Limits",
+  "Cooling Tunnel 1, Faults and Repairs"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 13.7,
+ "dollars": 0.010972,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2722,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

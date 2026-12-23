@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"1.2 m\", \"page\": \"Oven 1, Spare Parts and Storage\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 19.6,
+ "dollars": 0.0007806,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3586,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 126
+ },
+ "searches": [
+  "Oven 1 spare mesh belt storage drum minimum diameter",
+  "Oven 1 spare wire belt roll-up drum minimum bend diameter",
+  "Oven 1 spare conveyor mesh band storage reel minimum core diameter"
+ ],
+ "found": true,
+ "answer": "1.2 m",
+ "pages": [
+  "Oven 1, Spare Parts and Storage",
+  "Conveyor 2, Purpose and Main Data",
+  "Conveyor 2, Spare Parts and Storage",
+  "Oven 3, Spare Parts and Storage",
+  "Oven 2, Purpose and Main Data"
+ ]
+}

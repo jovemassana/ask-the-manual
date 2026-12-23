@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"Wait 5 minutes for the inverter capacitors to discharge before you open the drive cabinet.\", \"page\": \"Conveyor 2, Stopping and Making Safe\"}",
+ "found": true,
+ "answer": "Wait 5 minutes for the inverter capacitors to discharge before you open the drive cabinet.",
+ "pages": "all",
+ "model": "claude-haiku-5-5",
+ "seconds": 11.0,
+ "dollars": 0.00113399,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 892,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 275
+ }
+}

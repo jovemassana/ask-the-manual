@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"100 mm\", \"page\": \"Metal Detector, Spare Parts and Storage\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 19.7,
+ "dollars": 0.0008882,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3664,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 310
+ },
+ "searches": [
+  "Metal Detector conveyor belt minimum core diameter loose roll storage",
+  "Metal Detector belt storage roll minimum bore diameter",
+  "Metal Detector belt coiling core size storage specification"
+ ],
+ "found": true,
+ "answer": "100 mm",
+ "pages": [
+  "Metal Detector, Spare Parts and Storage",
+  "Metal Detector, Purpose and Main Data",
+  "Wrapper 2, Purpose and Main Data",
+  "Wrapper 3, Purpose and Main Data",
+  "Metal Detector, Cleaning"
+ ]
+}

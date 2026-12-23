@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Pallet Wrapper, Starting the Wrapper",
+  "Carton Erector, Starting the Machine",
+  "Conveyor 3, Starting the Conveyor",
+  "Wrapper 3, Stopping and Making Safe",
+  "Pallet Wrapper, Purpose and Main Data"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 7.7,
+ "dollars": 0.009996000000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2478,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

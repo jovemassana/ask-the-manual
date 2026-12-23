@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"56 A\", \"page\": \"Mixer 1, Settings and Limits\"}",
+ "found": true,
+ "answer": "56 A",
+ "pages": "all",
+ "model": "claude-sonnet-5-5",
+ "seconds": 8.4,
+ "dollars": 0.330922,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 82637,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 37
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"40°C\", \"page\": \"\"}",
+ "found": true,
+ "answer": "40°C",
+ "pages": [],
+ "model": "claude-haiku-5-5",
+ "seconds": 11.2,
+ "dollars": 0.00028030000000000004,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 983,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 167
+ }
+}

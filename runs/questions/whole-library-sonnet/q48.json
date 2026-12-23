@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"about 90 seconds\", \"page\": \"Wrapper 3, Starting the Machine\"}",
+ "found": true,
+ "answer": "about 90 seconds",
+ "pages": "all",
+ "model": "claude-sonnet-5-5",
+ "seconds": 9.1,
+ "dollars": 0.012030900000000002,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 857,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 42
+ }
+}

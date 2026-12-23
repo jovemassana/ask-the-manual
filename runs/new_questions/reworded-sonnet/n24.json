@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 13.8,
+ "dollars": 0.01497,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3498,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 97
+ },
+ "searches": [
+  "Oven 2 maximum temperature difference between adjacent heating zones",
+  "Oven 2 maximum allowable zone-to-zone temperature differential setpoint burner zones",
+  "Oven 2 baking oven temperature gradient limit between consecutive zones"
+ ],
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Oven 1, Purpose and Main Data",
+  "Oven 3, Purpose and Main Data",
+  "Oven 2, Starting the Oven",
+  "Oven 2, Purpose and Main Data",
+  "Oven 1, Start-Up"
+ ]
+}

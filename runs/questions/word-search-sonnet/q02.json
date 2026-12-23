@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"ISO VG 46\", \"page\": \"Mixer 2, Lubrication\"}",
+ "found": true,
+ "answer": "ISO VG 46",
+ "pages": [
+  "Mixer 2, Lubrication",
+  "Oven 2, Lubrication",
+  "Oven 3, Lubrication",
+  "Mixer 2, Spare Parts and Storage",
+  "Metal Detector, Lubrication"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 8.8,
+ "dollars": 0.010954,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2640,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 39
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"no more than 5 bar\", \"page\": \"Conveyor 1, Cleaning\"}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 15.0,
+ "dollars": 0.015912,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3631,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 138
+ },
+ "searches": [
+  "Conveyor 1 maximum water pressure for washing down with clean water",
+  "Conveyor 1 cleaning instructions permitted rinse pressure bar psi water jet",
+  "Conveyor 1 sanitation procedure high-pressure hose wash limit maximum spray pressure"
+ ],
+ "found": true,
+ "answer": "no more than 5 bar",
+ "pages": [
+  "Conveyor 1, Cleaning",
+  "Conveyor 3, Cleaning",
+  "Conveyor 2, Cleaning",
+  "Mixer 2, Cleaning",
+  "Mixer 2, Settings and Limits"
+ ]
+}

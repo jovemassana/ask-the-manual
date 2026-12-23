@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"Roughly 1/2 inch (about 12 mm) per bead, adjust to the box size and tape spec\", \"page\": \"\"}",
+ "found": true,
+ "answer": "Roughly 1/2 inch (about 12 mm) per bead, adjust to the box size and tape spec",
+ "pages": [],
+ "model": "claude-haiku-5-5",
+ "seconds": 12.8,
+ "dollars": 0.0002243,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 983,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 55
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"about 25-30 ohms\", \"page\": \"\"}",
+ "found": true,
+ "answer": "about 25-30 ohms",
+ "pages": [],
+ "model": "claude-haiku-5-5",
+ "seconds": 10.4,
+ "dollars": 0.0003002,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 980,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 208
+ }
+}

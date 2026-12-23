@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"25 kg\", \"page\": \"Mixer 3, Starting the Mixer\"}",
+ "found": true,
+ "answer": "25 kg",
+ "pages": [
+  "Mixer 3, Starting the Mixer",
+  "Mixer 3, Purpose and Main Data",
+  "Mixer 1, Purpose and Main Data",
+  "Mixer 3, Stopping and Making Safe",
+  "Mixer 1, Settings and Limits"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 10.5,
+ "dollars": 0.010618,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2556,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 39
+ }
+}

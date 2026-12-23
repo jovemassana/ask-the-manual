@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"Do not run above 90 packs per minute with packs longer than 200 mm\", \"page\": \"Wrapper 1, Settings and Operating Limits\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 7.8,
+ "dollars": 0.0006242,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2585,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 214
+ },
+ "found": true,
+ "answer": "Do not run above 90 packs per minute with packs longer than 200 mm",
+ "pages": [
+  "Wrapper 1, Settings and Operating Limits",
+  "Mixer 2, Settings and Limits",
+  "Wrapper 3, Settings and Limits",
+  "Pallet Wrapper, Purpose and Main Data",
+  "Conveyor 4, Settings and Limits"
+ ]
+}

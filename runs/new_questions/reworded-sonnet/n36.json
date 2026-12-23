@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"5 minutes\", \"page\": \"Moulder 2, Stopping and Making Safe\"}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 17.6,
+ "dollars": 0.015368,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3465,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 150
+ },
+ "searches": [
+  "Moulder 2 motor controller discharge time after power isolation before opening enclosure",
+  "Moulder 2 drive capacitor residual voltage wait time warning, wait minutes after disconnecting supply",
+  "Moulder 2 motor control cabinet door interlock DC bus capacitor discharge delay before servicing"
+ ],
+ "found": true,
+ "answer": "5 minutes",
+ "pages": [
+  "Metal Detector, Stopping and Making Safe",
+  "Wrapper 2, Stopping and Making Safe",
+  "Moulder 2, Starting the Moulder",
+  "Moulder 2, Stopping and Making Safe",
+  "Compressor 2, Stopping and Making Safe"
+ ]
+}

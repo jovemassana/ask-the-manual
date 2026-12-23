@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Conveyor 2, Cleaning",
+  "Flour Sifter, Starting the Sifter",
+  "Conveyor 3, Cleaning",
+  "Moulder 2, Purpose and Main Data",
+  "Flour Sifter, Faults and Repairs"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 8.9,
+ "dollars": 0.010372000000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2572,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

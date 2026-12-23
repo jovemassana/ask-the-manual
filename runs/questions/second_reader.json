@@ -1,0 +1,230 @@
+{
+ "q01": {
+  "56 A": "right"
+ },
+ "q02": {
+  "ISO VG 46": "right"
+ },
+ "q03": {
+  "M3-DP-015": "right"
+ },
+ "q04": {
+  "below 6,500 gauss": "right",
+  "6,500 gauss": "right"
+ },
+ "q05": {
+  "one full set (the manual gives the dough quantity only as the first 25 kg; the waste bin instruction reads: \"Send the first 25 kg of dough to the waste bin\")": "wrong",
+  "25 kg": "right",
+  "the first 25 kg of dough": "right"
+ },
+ "q06": {
+  "120 s": "right"
+ },
+ "q07": {
+  "210 Nm": "right",
+  "Not stated in the Oven 2 manual's weekly and monthly care section as a drum bearing housing torque; see below": "wrong"
+ },
+ "q08": {
+  "at or below 2 bar": "right",
+  "2 bar": "right"
+ },
+ "q09": {
+  "20 m": "right",
+  "The first 20 m is a convection section": "right"
+ },
+ "q10": {
+  "1.4 L of ISO VG 220 synthetic gear oil": "right",
+  "ISO VG 220 synthetic gear oil (1.4 L)": "right",
+  "ISO VG 220 synthetic gear oil": "right",
+  "Synthetic PAO... ": "wrong"
+ },
+ "q11": {
+  "a contact time of 10 minutes": "right",
+  "10 minutes": "right"
+ },
+ "q12": {
+  "synthetic gear oil, ISO VG 220": "right",
+  "Synthetic gear oil, ISO VG 220, food-grade H1 approved (fill quantity 1.4 L)": "wrong"
+ },
+ "q13": {
+  "2 mm": "right"
+ },
+ "q14": {
+  "C4-WP-022": "right"
+ },
+ "q15": {
+  "45 N·m": "wrong",
+  "85 N·m": "right"
+ },
+ "q16": {
+  "2 bar": "right"
+ },
+ "q17": {
+  "W2-517": "right",
+  "C2-... ": "wrong"
+ },
+ "q18": {
+  "45 °C": "right",
+  "Warm water at 45 °C": "right"
+ },
+ "q19": {
+  "300 kHz": "right"
+ },
+ "q20": {
+  "ISO VG 68 chain oil": "right",
+  "ISO VG 68 chain oil (food-grade H1), brushed on a light coat every 80 running hours": "right"
+ },
+ "q21": {
+  "150 mm below the rim": "right",
+  "150 mm": "right"
+ },
+ "q22": {
+  "food-grade synthetic gear oil, ISO VG 320": "wrong",
+  "ISO VG 220": "right",
+  "food-grade synthetic gear oil of grade ISO VG 220": "right",
+  "synthetic gear oil of grade ISO VG 220": "right"
+ },
+ "q23": {
+  "82 mm": "right",
+  "1,008 mm apart, which is 0.8 % elongation": "wrong"
+ },
+ "q24": {
+  "return air humidity in the tunnel must stay below 55 % RH": "right",
+  "55 % RH": "right",
+  "below 60 % RH": "wrong"
+ },
+ "q25": {
+  "M2-CS-0075": "right"
+ },
+ "q26": {
+  "Synthetic screw compressor oil, ISO VG 46": "right",
+  "ISO VG 46": "right"
+ },
+ "q27": {
+  "3.5 mm": "right"
+ },
+ "q28": {
+  "24 h": "right"
+ },
+ "q29": {
+  "alarm E04": "right",
+  "E04": "right"
+ },
+ "q30": {
+  "2 s": "right"
+ },
+ "q31": {
+  "50 mm": "right"
+ },
+ "q32": {
+  "at least 500 mm": "right",
+  "500 mm": "right"
+ },
+ "q33": {
+  "5 min": "right",
+  "Holding off for the inverter capacitors to discharge is not stated for Mixer 3 in the manual. Mixer 3's Stopping section says to wait 5 min for the drive's DC bus to discharge.": "wrong"
+ },
+ "q34": {
+  "FS-02": "right"
+ },
+ "q35": {
+  "2 mm, stainless steel woven mesh": "right",
+  "2 mm": "right"
+ },
+ "q36": {
+  "below 40 °C": "right"
+ },
+ "q37": {
+  "30 s": "right"
+ },
+ "q38": {
+  "Alarm A21, band drift": "right",
+  "A21": "right",
+  "Alarm A21": "right"
+ },
+ "q39": {
+  "O3-GK-0300": "right"
+ },
+ "q40": {
+  "within 0.5 °C": "right"
+ },
+ "q41": {
+  "below 60 %": "right"
+ },
+ "q42": {
+  "Wait 5 minutes for the inverter capacitors to discharge before you open the drive cabinet.": "right",
+  "5 minutes": "right"
+ },
+ "q43": {
+  "5 s": "right"
+ },
+ "q44": {
+  "C3-04": "right"
+ },
+ "q45": {
+  "6 bar": "right"
+ },
+ "q46": {
+  "W1-0410": "right"
+ },
+ "q47": {
+  "A44": "right"
+ },
+ "q48": {
+  "about 90 seconds": "right"
+ },
+ "q49": {
+  "180 ms": "right"
+ },
+ "q50": {
+  "25 Nm": "right"
+ },
+ "q51": {
+  "up to 5 s": "right"
+ },
+ "q52": {
+  "0.3 mm": "right",
+  "deeper than 0.3 mm": "right"
+ },
+ "q53": {
+  "10 s": "right"
+ },
+ "q54": {
+  "A21": "right"
+ },
+ "q55": {
+  "5 years": "right",
+  "Discard a stored belt after 5 years even if it is unused.": "right"
+ },
+ "q56": {
+  "at least 150 mm from the fins": "right",
+  "at least 150 mm": "right"
+ },
+ "q57": {
+  "2,000 L": "right",
+  "2,000 L receiver": "right"
+ },
+ "q58": {
+  "D-118": "right",
+  "Alarm D-118, high dew point": "right"
+ },
+ "q59": {
+  "3 mm": "right"
+ },
+ "q60": {
+  "PW-118": "right"
+ },
+ "q61": {
+  "Not stated as a minimum batch size for Mixer 1; the manual gives a maximum batch of 400 kg of dough": "right"
+ },
+ "q70": {
+  "ratio 40:1": "wrong",
+  "The manual does not give a gear ratio. It states the gearbox holds 1.4 L of ISO VG 220 synthetic gear oil, changed every 4,000 h.": "right"
+ },
+ "q83": {
+  "Check the tightness of the fan impeller hub screws on all three fans.": "wrong"
+ },
+ "q87": {
+  "A14": "wrong"
+ }
+}

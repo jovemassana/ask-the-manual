@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-haiku-5-5",
+ "seconds": 13.4,
+ "dollars": 0.0008514,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3735,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 208
+ },
+ "searches": [
+  "air filter element micron rating Wrapper 2",
+  "air filter micron filtration rating Wrapper 2 machine manual",
+  "air cleaner element filtration grade micron Wrapper 2"
+ ],
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Wrapper 2, Weekly and Monthly Care",
+  "Compressor 1, Purpose and Main Data",
+  "Metal Detector, Faults and Repairs",
+  "Compressor 1, Monthly and Hourly Service",
+  "Compressor 2, Wear Parts"
+ ]
+}

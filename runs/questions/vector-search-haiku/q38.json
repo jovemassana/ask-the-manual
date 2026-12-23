@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"Alarm A21\", \"page\": \"Oven 2, Faults and Repairs\"}",
+ "found": true,
+ "answer": "Alarm A21",
+ "pages": [
+  "Oven 1, Faults and Repairs",
+  "Mixer 1, Faults and Repairs",
+  "Moulder 1, Faults and Repairs",
+  "Conveyor 1, Faults and Repairs",
+  "Oven 2, Faults and Repairs"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 9.0,
+ "dollars": 0.0006817,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2755,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 261
+ }
+}

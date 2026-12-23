@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"below 80 °C\", \"page\": \"Oven 3, Stopping and Making Safe\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 8.4,
+ "dollars": 0.0006360000000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2559,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 248
+ },
+ "found": true,
+ "answer": "below 80 °C",
+ "pages": [
+  "Cooling Tunnel 1, Stopping and Making Safe",
+  "Cooling Tunnel 1, Settings and Limits",
+  "Oven 3, Wear Parts",
+  "Oven 3, Stopping and Making Safe",
+  "Chocolate Coater, Stopping and Making Safe"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Conveyor 2, Weekly and Monthly Care",
+  "Conveyor 4, Monthly Care",
+  "Compressor 2, Starting the Compressor",
+  "Compressor 1, Pressure and Temperature Settings",
+  "Conveyor 2, Spare Parts and Storage"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 17.4,
+ "dollars": 0.010376000000000002,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2573,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

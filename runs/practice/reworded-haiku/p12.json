@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-haiku-5-5",
+ "seconds": 13.7,
+ "dollars": 0.000799,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3628,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 146
+ },
+ "searches": [
+  "Oven 3 band drive motor maximum starts per hour",
+  "Oven 3 band drive motor max starts/hour limit",
+  "Oven 3 band drive motor permitted number of starts per hour"
+ ],
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Oven 1, Purpose and Main Data",
+  "Mixer 3, Purpose and Main Data",
+  "Oven 2, Purpose and Main Data",
+  "Oven 3, Purpose and Main Data",
+  "Oven 3, Starting the Oven"
+ ]
+}

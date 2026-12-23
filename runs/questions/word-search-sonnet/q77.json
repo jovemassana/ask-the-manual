@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Wrapper 3, Wear Parts",
+  "Carton Erector, Weekly and Monthly Care",
+  "Wrapper 1, Wear Parts",
+  "Moulder 1, Wear Parts",
+  "Wrapper 2, Lubrication"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 17.1,
+ "dollars": 0.011048,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2741,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

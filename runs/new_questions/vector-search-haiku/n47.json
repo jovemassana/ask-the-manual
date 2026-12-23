@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-haiku-5-5",
+ "seconds": 10.1,
+ "dollars": 0.0005206000000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2582,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ },
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Oven 1, Purpose and Main Data",
+  "Oven 3, Purpose and Main Data",
+  "Oven 3, Settings and Limits",
+  "Oven 2, Purpose and Main Data",
+  "Oven 1, Shutdown and Making Safe"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Chocolate Coater, Lubrication",
+  "Chocolate Coater, Purpose and Main Data",
+  "Chocolate Coater, Daily Checks",
+  "Chocolate Coater, Weekly and Monthly Care",
+  "Chocolate Coater, Wear Parts"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 13.2,
+ "dollars": 0.010376000000000002,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2573,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

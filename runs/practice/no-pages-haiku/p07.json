@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"I don't have Oven 3's specific setting, so this is a best guess: about 6 bar (roughly 85 psi), adjust per the machine's data plate.\", \"page\": \"\"}",
+ "found": true,
+ "answer": "I don't have Oven 3's specific setting, so this is a best guess: about 6 bar (roughly 85 psi), adjust per the machine's data plate.",
+ "pages": [],
+ "model": "claude-haiku-5-5",
+ "seconds": 12.8,
+ "dollars": 0.0002323,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 983,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 71
+ }
+}

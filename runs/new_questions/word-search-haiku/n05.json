@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"Hydraulic oil ISO VG 46\", \"page\": \"Oven 2, Lubrication\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 7.8,
+ "dollars": 0.0005448,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2608,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 46
+ },
+ "found": true,
+ "answer": "Hydraulic oil ISO VG 46",
+ "pages": [
+  "Oven 2, Lubrication",
+  "Mixer 2, Lubrication",
+  "Oven 2, Stopping and Making Safe",
+  "Oven 3, Lubrication",
+  "Chocolate Coater, Spare Parts and Storage"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"8.6 bar\", \"page\": \"Compressor 1, Pressure and Temperature Settings\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 10.1,
+ "dollars": 0.0005941,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2692,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 111
+ },
+ "found": true,
+ "answer": "8.6 bar",
+ "pages": [
+  "Compressor 1, Pressure and Temperature Settings",
+  "Compressor 2, Settings and Limits",
+  "Compressor 1, Faults and Repairs",
+  "Compressor 2, Starting the Compressor",
+  "Compressor 1, Monthly and Hourly Service"
+ ]
+}

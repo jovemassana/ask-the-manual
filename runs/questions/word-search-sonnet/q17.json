@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"W2-517\", \"page\": \"Wrapper 2, Wear Parts\"}",
+ "found": true,
+ "answer": "W2-517",
+ "pages": [
+  "Wrapper 2, Wear Parts",
+  "Moulder 2, Wear Parts",
+  "Moulder 1, Spare Parts and Storage",
+  "Conveyor 2, Spare Parts and Storage",
+  "Cooling Tunnel 2, Wear Parts"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 11.4,
+ "dollars": 0.01052,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2534,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 38
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"A12\", \"page\": \"Cooling Tunnel 2, Faults and Repairs\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 8.6,
+ "dollars": 0.00120589,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 884,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 422
+ },
+ "found": true,
+ "answer": "A12",
+ "pages": "all"
+}

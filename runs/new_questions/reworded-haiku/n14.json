@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"4 bar\", \"page\": \"Cooling Tunnel 1, Checks Before Start\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 18.5,
+ "dollars": 0.0008608,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3712,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 236
+ },
+ "searches": [
+  "Cooling Tunnel 1 tracking unit regulator gauge air pressure setting",
+  "Cooling Tunnel 1 air regulator tracking unit pressure bar psi",
+  "biscuit cooling tunnel 1 tracking unit air supply pressure gauge specification"
+ ],
+ "found": true,
+ "answer": "4 bar",
+ "pages": [
+  "Cooling Tunnel 1, Checks Before Start",
+  "Cooling Tunnel 2, Purpose and Main Data",
+  "Cooling Tunnel 2, Faults and Repairs",
+  "Cooling Tunnel 2, Starting the Tunnel",
+  "Cooling Tunnel 1, Purpose and Main Data"
+ ]
+}

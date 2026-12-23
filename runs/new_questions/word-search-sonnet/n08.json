@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"every 3 months\", \"page\": \"Conveyor 2, Spare Parts and Storage\"}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 8.6,
+ "dollars": 0.010518,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2521,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 43
+ },
+ "found": true,
+ "answer": "every 3 months",
+ "pages": [
+  "Conveyor 2, Spare Parts and Storage",
+  "Conveyor 2, Daily Checks",
+  "Conveyor 4, Faults and Repairs",
+  "Conveyor 4, Daily Check",
+  "Compressor 2, Faults and Repairs"
+ ]
+}

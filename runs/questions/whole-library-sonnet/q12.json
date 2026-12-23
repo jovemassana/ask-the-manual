@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"synthetic gear oil, ISO VG 220\", \"page\": \"Conveyor 2, Lubrication\"}",
+ "found": true,
+ "answer": "synthetic gear oil, ISO VG 220",
+ "pages": "all",
+ "model": "claude-sonnet-5-5",
+ "seconds": 10.6,
+ "dollars": 0.0120809,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 852,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 49
+ }
+}

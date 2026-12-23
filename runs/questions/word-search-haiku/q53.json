@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"10 s\", \"page\": \"Cooling Tunnel 1, Starting the Tunnel\"}",
+ "found": true,
+ "answer": "10 s",
+ "pages": [
+  "Cooling Tunnel 2, Spare Parts and Storage",
+  "Cooling Tunnel 2, Starting the Tunnel",
+  "Cooling Tunnel 2, Purpose and Main Data",
+  "Cooling Tunnel 1, Starting the Tunnel",
+  "Pallet Wrapper, Settings and Limits"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 11.8,
+ "dollars": 0.0006395999999999999,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2627,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 228
+ }
+}

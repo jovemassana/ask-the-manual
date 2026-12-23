@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"170 °C\", \"page\": \"Mixer 1, Settings and Limits\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 6.9,
+ "dollars": 0.00101189,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 874,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 38
+ },
+ "found": true,
+ "answer": "170 °C",
+ "pages": "all"
+}

@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"10 mm\", \"page\": \"Moulder 1, Daily Check\"}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 10.8,
+ "dollars": 0.010124,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2440,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 36
+ },
+ "found": true,
+ "answer": "10 mm",
+ "pages": [
+  "Moulder 2, Weekly and Monthly Care",
+  "Moulder 1, Daily Check",
+  "Moulder 1, Settings and Limits",
+  "Moulder 2, Starting the Moulder",
+  "Moulder 2, Spare Parts and Storage"
+ ]
+}

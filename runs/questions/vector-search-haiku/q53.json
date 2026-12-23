@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"10 s\", \"page\": \"Cooling Tunnel 1, Starting the Tunnel\"}",
+ "found": true,
+ "answer": "10 s",
+ "pages": [
+  "Cooling Tunnel 1, Checks Before Start",
+  "Cooling Tunnel 1, Purpose and Main Data",
+  "Cooling Tunnel 1, Settings and Limits",
+  "Cooling Tunnel 2, Stopping and Making Safe",
+  "Cooling Tunnel 1, Starting the Tunnel"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 10.5,
+ "dollars": 0.0005924999999999999,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2534,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 171
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"A44\", \"page\": \"Wrapper 2, Faults and Repairs, A44 Print mark not found\"}",
+ "found": true,
+ "answer": "A44",
+ "pages": [
+  "Wrapper 2, Faults and Repairs",
+  "Wrapper 3, Faults and Repairs",
+  "Pallet Wrapper, Faults and Repairs",
+  "Wrapper 2, Purpose and Main Data",
+  "Pallet Wrapper, Starting the Wrapper"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 12.1,
+ "dollars": 0.01122,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2684,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 48
+ }
+}

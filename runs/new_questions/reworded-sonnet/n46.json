@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 13.5,
+ "dollars": 0.015342000000000001,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3576,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 103
+ },
+ "searches": [
+  "Oven 3 wire band conveyor belt maximum permissible stretch before replacement",
+  "Oven 3 mesh belt chain elongation limit wear tolerance replace",
+  "Oven 3 wire mesh conveyor belt maintenance inspection elongation percent maximum"
+ ],
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Oven 1, Spare Parts and Storage",
+  "Oven 1, Wear Parts",
+  "Conveyor 1, Belt Tension, Tracking and Limits",
+  "Oven 3, Purpose and Main Data",
+  "Oven 1, Cleaning"
+ ]
+}

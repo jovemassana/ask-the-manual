@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-haiku-5-5",
+ "seconds": 12.9,
+ "dollars": 0.0007669,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3620,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 85
+ },
+ "searches": [
+  "Conveyor 2 bearing vibration velocity limit",
+  "Conveyor 2 bearing vibration max RMS velocity mm/s",
+  "Conveyor 2 bearing vibration alarm threshold setpoint"
+ ],
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Flour Sifter, Settings and Limits",
+  "Conveyor 4, Settings and Limits",
+  "Conveyor 2, Lubrication",
+  "Conveyor 3, Gearbox and Bearing Lubrication",
+  "Metal Detector, Faults and Repairs"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"0.4 mm\", \"page\": \"Pallet Wrapper, Monthly Care\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 10.2,
+ "dollars": 0.00101389,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 874,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 42
+ },
+ "found": true,
+ "answer": "0.4 mm",
+ "pages": "all"
+}

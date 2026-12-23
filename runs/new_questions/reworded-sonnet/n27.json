@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"C1-LAG-320\", \"page\": \"Conveyor 1, Wear Parts\"}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 14.7,
+ "dollars": 0.015852,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3651,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 124
+ },
+ "searches": [
+  "Conveyor 1 drive drum lagging part number spare parts list",
+  "Conveyor 1 head pulley rubber lagging stock code replacement parts",
+  "Conveyor 1 drive roller friction covering catalogue number parts manual"
+ ],
+ "found": true,
+ "answer": "C1-LAG-320",
+ "pages": [
+  "Conveyor 2, Spare Parts and Storage",
+  "Conveyor 1, Spare Parts and Storage",
+  "Conveyor 1, Wear Parts",
+  "Conveyor 3, Spare Parts and Storage",
+  "Metal Detector, Wear Parts"
+ ]
+}

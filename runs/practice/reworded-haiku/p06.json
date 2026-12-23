@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"ISO VG 46\", \"page\": \"Compressor 1, Oil and Lubrication\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 15.4,
+ "dollars": 0.0009962,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3759,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 488
+ },
+ "searches": [
+  "Compressor 1 air end oil top up grade",
+  "Compressor 1 air end lubricant specification",
+  "Compressor 1 rotor housing oil viscosity ISO grade"
+ ],
+ "found": true,
+ "answer": "ISO VG 46",
+ "pages": [
+  "Compressor 1, Oil and Lubrication",
+  "Metal Detector, Lubrication",
+  "Compressor 2, Gearbox Lubrication",
+  "Mixer 2, Lubrication",
+  "Compressor 1, Purpose and Main Data"
+ ]
+}

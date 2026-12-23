@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"below 40 °C\", \"page\": \"Conveyor 2, Stopping and Making Safe\"}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 13.6,
+ "dollars": 0.015554000000000002,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3499,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 155
+ },
+ "searches": [
+  "Conveyor 2 oven wire mesh belt maximum safe touch temperature before manual contact",
+  "Conveyor 2 oven conveyor belt cool-down temperature before maintenance personnel handle belt surface",
+  "Conveyor 2 baking oven burn hazard hot surface belt temperature below which safe to touch"
+ ],
+ "found": true,
+ "answer": "below 40 °C",
+ "pages": [
+  "Conveyor 2, Stopping and Making Safe",
+  "Conveyor 2, Daily Checks",
+  "Conveyor 2, Lubrication",
+  "Oven 3, Purpose and Main Data",
+  "Conveyor 1, Daily Check"
+ ]
+}

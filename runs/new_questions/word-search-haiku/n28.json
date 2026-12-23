@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-haiku-5-5",
+ "seconds": 11.5,
+ "dollars": 0.0005675,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2544,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 117
+ },
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Conveyor 4, Stopping and Making Safe",
+  "Oven 3, Purpose and Main Data",
+  "Mixer 3, Spare Parts and Storage",
+  "Moulder 1, Faults and Repairs",
+  "Conveyor 1, Daily Check"
+ ]
+}

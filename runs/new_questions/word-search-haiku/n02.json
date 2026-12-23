@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"ISO VG 220\", \"page\": \"Mixer 3, Lubrication\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 7.2,
+ "dollars": 0.0005475,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2639,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 39
+ },
+ "found": true,
+ "answer": "ISO VG 220",
+ "pages": [
+  "Mixer 3, Lubrication",
+  "Mixer 2, Lubrication",
+  "Metal Detector, Lubrication",
+  "Conveyor 3, Gearbox and Bearing Lubrication",
+  "Conveyor 4, Lubrication"
+ ]
+}

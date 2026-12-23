@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"12 %\", \"page\": \"Oven 3, Settings and Limits\"}",
+ "found": true,
+ "answer": "12 %",
+ "pages": [
+  "Oven 3, Settings and Limits",
+  "Oven 3, Faults and Repairs",
+  "Oven 3, Starting the Oven",
+  "Oven 3, Purpose and Main Data",
+  "Oven 2, Starting the Oven"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 8.4,
+ "dollars": 0.0005266,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2542,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 36
+ }
+}

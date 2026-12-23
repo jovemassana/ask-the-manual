@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"210 Nm\", \"page\": \"Oven 2, Weekly and Monthly Care\"}",
+ "found": true,
+ "answer": "210 Nm",
+ "pages": [
+  "Oven 3, Lubrication",
+  "Oven 2, Lubrication",
+  "Oven 1, Lubrication",
+  "Oven 2, Weekly and Monthly Care",
+  "Conveyor 2, Lubrication"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 10.0,
+ "dollars": 0.010948000000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2631,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 42
+ }
+}

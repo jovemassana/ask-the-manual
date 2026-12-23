@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"below 40 °C\", \"page\": \"Conveyor 2, Stopping and Making Safe\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 15.8,
+ "dollars": 0.0008943,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3572,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 359
+ },
+ "searches": [
+  "Conveyor 2 wire mesh belt cooling temperature safe handling threshold",
+  "Conveyor 2 metal belt surface temperature touch safe limit",
+  "Conveyor 2 wire web cool-down interval before manual contact"
+ ],
+ "found": true,
+ "answer": "below 40 °C",
+ "pages": [
+  "Conveyor 2, Stopping and Making Safe",
+  "Conveyor 1, Cleaning",
+  "Chocolate Coater, Cleaning",
+  "Conveyor 1, Daily Check",
+  "Conveyor 2, Cleaning"
+ ]
+}

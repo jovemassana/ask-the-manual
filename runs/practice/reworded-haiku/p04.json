@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"8.6 bar\", \"page\": \"Compressor 1, Pressure and Temperature Settings\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 19.7,
+ "dollars": 0.0008506,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3686,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 226
+ },
+ "searches": [
+  "safety valve set pressure Compressor 1",
+  "relief valve setpoint compressor 1",
+  "pressure relief valve opening pressure C-1 air compressor"
+ ],
+ "found": true,
+ "answer": "8.6 bar",
+ "pages": [
+  "Compressor 1, Pressure and Temperature Settings",
+  "Compressor 2, Starting the Compressor",
+  "Compressor 2, Settings and Limits",
+  "Compressor 1, Monthly and Hourly Service",
+  "Compressor 1, Faults and Repairs"
+ ]
+}

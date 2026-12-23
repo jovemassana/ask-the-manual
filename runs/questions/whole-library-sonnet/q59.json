@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"3 mm\", \"page\": \"Carton Erector, Daily Checks\"}",
+ "found": true,
+ "answer": "3 mm",
+ "pages": "all",
+ "model": "claude-sonnet-5-5",
+ "seconds": 13.9,
+ "dollars": 0.012754900000000003,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 858,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 114
+ }
+}

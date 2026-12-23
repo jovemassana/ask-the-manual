@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"ISO VG 320\", \"page\": \"Carton Erector, Lubrication\"}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 13.8,
+ "dollars": 0.016122,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3646,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 153
+ },
+ "searches": [
+  "Carton Erector flap folder gearbox recommended lubricant ISO VG grade food grade synthetic gear oil",
+  "Carton Erector gear reducer lubrication specification NSF H1 oil viscosity ISO VG",
+  "Carton Erector lubrication chart flap folding mechanism gearbox oil type and viscosity"
+ ],
+ "found": true,
+ "answer": "ISO VG 320",
+ "pages": [
+  "Carton Erector, Lubrication",
+  "Metal Detector, Lubrication",
+  "Wrapper 2, Lubrication",
+  "Conveyor 3, Gearbox and Bearing Lubrication",
+  "Chocolate Coater, Lubrication"
+ ]
+}

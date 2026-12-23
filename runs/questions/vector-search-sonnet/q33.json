@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"5 min\", \"page\": \"Mixer 3, Stopping and Making Safe\"}",
+ "found": true,
+ "answer": "5 min",
+ "pages": [
+  "Mixer 3, Stopping and Making Safe",
+  "Mixer 2, Stopping and Making Safe",
+  "Oven 3, Stopping and Making Safe",
+  "Mixer 1, Stopping and Making Safe",
+  "Mixer 3, Wear Parts"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 9.6,
+ "dollars": 0.010408,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2501,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 40
+ }
+}

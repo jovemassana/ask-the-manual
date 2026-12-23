@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"5 minutes\", \"page\": \"Moulder 2, Stopping and Making Safe\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 7.7,
+ "dollars": 0.0006422999999999999,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2473,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 295
+ },
+ "found": true,
+ "answer": "5 minutes",
+ "pages": [
+  "Moulder 2, Stopping and Making Safe",
+  "Conveyor 4, Stopping and Making Safe",
+  "Flour Sifter, Stopping and Making Safe",
+  "Moulder 2, Starting the Moulder",
+  "Conveyor 1, Stopping and Making Safe"
+ ]
+}

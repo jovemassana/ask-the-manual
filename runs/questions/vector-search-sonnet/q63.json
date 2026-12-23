@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Mixer 3, Settings and Limits",
+  "Mixer 2, Settings and Limits",
+  "Mixer 1, Settings and Limits",
+  "Mixer 3, Daily Check",
+  "Mixer 3, Starting the Mixer"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 7.7,
+ "dollars": 0.010284000000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2550,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

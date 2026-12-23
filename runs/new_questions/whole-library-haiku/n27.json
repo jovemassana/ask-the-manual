@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"C1-LAG-320\", \"page\": \"Conveyor 1, Wear Parts\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 9.7,
+ "dollars": 0.00113259,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 880,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 277
+ },
+ "found": true,
+ "answer": "C1-LAG-320",
+ "pages": "all"
+}

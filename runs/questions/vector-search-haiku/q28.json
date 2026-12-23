@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"24 h\", \"page\": \"Carton Erector, Spare Parts and Storage\"}",
+ "found": true,
+ "answer": "24 h",
+ "pages": [
+  "Carton Erector, Spare Parts and Storage",
+  "Carton Erector, Starting the Machine",
+  "Carton Erector, Purpose and Main Data",
+  "Carton Erector, Stopping and Making Safe",
+  "Carton Erector, Wear Parts"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 9.4,
+ "dollars": 0.0005851000000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2502,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 169
+ }
+}

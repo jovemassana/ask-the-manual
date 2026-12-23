@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"FS-1090\", \"page\": \"Flour Sifter, Spare Parts and Storage\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 7.5,
+ "dollars": 0.00110699,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 872,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 229
+ },
+ "found": true,
+ "answer": "FS-1090",
+ "pages": "all"
+}

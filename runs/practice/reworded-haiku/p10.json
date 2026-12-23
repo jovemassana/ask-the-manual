@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"A44\", \"page\": \"Wrapper 2, Faults and Repairs\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 17.7,
+ "dollars": 0.0009147000000000001,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3554,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 407
+ },
+ "searches": [
+  "Wrapper 2 registration mark not visible film, eye mark sensor error code",
+  "Wrapper 2 print registration mark photocell fault code",
+  "Wrapper 2 film eye alarm code (registration/mark not detected) biscuit wrapping machine"
+ ],
+ "found": true,
+ "answer": "A44",
+ "pages": [
+  "Pallet Wrapper, Starting the Wrapper",
+  "Wrapper 2, Faults and Repairs",
+  "Wrapper 3, Weekly and Monthly Care",
+  "Pallet Wrapper, Purpose and Main Data",
+  "Wrapper 2, Starting the Machine"
+ ]
+}

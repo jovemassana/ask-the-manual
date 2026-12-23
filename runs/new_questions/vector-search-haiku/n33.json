@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-haiku-5-5",
+ "seconds": 11.2,
+ "dollars": 0.0005634,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2496,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 128
+ },
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Wrapper 1, Cleaning",
+  "Wrapper 3, Starting the Machine",
+  "Compressor 2, Stopping and Making Safe",
+  "Wrapper 1, Starting the Wrapper",
+  "Cooling Tunnel 2, Cleaning"
+ ]
+}

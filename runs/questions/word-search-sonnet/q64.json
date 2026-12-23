@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Mixer 1, Weekly and Monthly Care",
+  "Conveyor 4, Monthly Care",
+  "Mixer 2, Settings and Limits",
+  "Mixer 1, Purpose and Main Data",
+  "Mixer 1, Settings and Limits"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 14.9,
+ "dollars": 0.010424000000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2585,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"10 min\", \"page\": \"Compressor 2, Stopping and Making Safe\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 12.0,
+ "dollars": 0.0008198000000000001,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3502,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 238
+ },
+ "searches": [
+  "compressor 2 speed controller discharge time",
+  "VFD DC bus capacitor discharge wait time",
+  "drive residual voltage lockout after power off"
+ ],
+ "found": true,
+ "answer": "10 min",
+ "pages": [
+  "Compressor 2, Stopping and Making Safe",
+  "Metal Detector, Stopping and Making Safe",
+  "Moulder 2, Stopping and Making Safe",
+  "Wrapper 2, Stopping and Making Safe",
+  "Chocolate Coater, Stopping and Making Safe"
+ ]
+}

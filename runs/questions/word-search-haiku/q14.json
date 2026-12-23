@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"C4-WP-022\", \"page\": \"Conveyor 4, Wear Parts\"}",
+ "found": true,
+ "answer": "C4-WP-022",
+ "pages": [
+  "Conveyor 4, Wear Parts",
+  "Cooling Tunnel 2, Wear Parts",
+  "Conveyor 4, Purpose and Main Data",
+  "Conveyor 1, Wear Parts",
+  "Moulder 2, Wear Parts"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 12.3,
+ "dollars": 0.0006161,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2692,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 155
+ }
+}

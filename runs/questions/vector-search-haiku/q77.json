@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Wrapper 2, Purpose and Main Data",
+  "Wrapper 2, Lubrication",
+  "Pallet Wrapper, Wear Parts",
+  "Conveyor 2, Wear Parts",
+  "Wrapper 2, Wear Parts"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 14.3,
+ "dollars": 0.0006122,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2750,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 124
+ }
+}

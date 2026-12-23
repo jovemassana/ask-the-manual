@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Chocolate Coater, Starting the Coater",
+  "Chocolate Coater, Purpose and Main Data",
+  "Chocolate Coater, Cleaning",
+  "Chocolate Coater, Settings and Limits",
+  "Chocolate Coater, Lubrication"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 10.4,
+ "dollars": 0.010564,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2620,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

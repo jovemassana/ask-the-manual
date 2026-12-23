@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"45 °C\", \"page\": \"Wrapper 3, Cleaning\"}",
+ "found": true,
+ "answer": "45 °C",
+ "pages": [
+  "Wrapper 3, Cleaning",
+  "Cooling Tunnel 1, Cleaning",
+  "Compressor 2, Cleaning",
+  "Metal Detector, Cleaning",
+  "Mixer 3, Cleaning"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 11.1,
+ "dollars": 0.010341999999999999,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2492,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 37
+ }
+}

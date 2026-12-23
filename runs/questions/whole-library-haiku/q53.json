@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"10 s\", \"page\": \"Cooling Tunnel 1, Starting the Tunnel\"}",
+ "found": true,
+ "answer": "10 s",
+ "pages": "all",
+ "model": "claude-haiku-5-5",
+ "seconds": 12.9,
+ "dollars": 0.00112769,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 888,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 264
+ }
+}

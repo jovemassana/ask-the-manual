@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": "all",
+ "model": "claude-sonnet-5-5",
+ "seconds": 15.8,
+ "dollars": 0.011642900000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 845,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 8
+ }
+}

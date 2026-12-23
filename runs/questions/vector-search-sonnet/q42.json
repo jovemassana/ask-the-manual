@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"5 minutes\", \"page\": \"Conveyor 2, Stopping and Making Safe\"}",
+ "found": true,
+ "answer": "5 minutes",
+ "pages": [
+  "Conveyor 2, Starting the Conveyor",
+  "Conveyor 2, Stopping and Making Safe",
+  "Conveyor 3, Starting the Conveyor",
+  "Conveyor 4, Stopping and Making Safe",
+  "Conveyor 4, Settings and Limits"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 7.5,
+ "dollars": 0.010114,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2420,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 43
+ }
+}

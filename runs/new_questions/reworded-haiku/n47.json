@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-haiku-5-5",
+ "seconds": 12.5,
+ "dollars": 0.0007381,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3496,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 77
+ },
+ "searches": [
+  "Oven 1 chamber wall insulation thickness",
+  "Oven 1 heat chamber side wall insulation depth mm",
+  "Biscuit oven zone 1 casing insulation thickness specification"
+ ],
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Oven 1, Purpose and Main Data",
+  "Oven 3, Settings and Limits",
+  "Oven 1, Shutdown and Making Safe",
+  "Oven 2, Starting the Oven",
+  "Oven 1, Zone Settings and Limits"
+ ]
+}

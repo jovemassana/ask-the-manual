@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"Not certain — best guess: PW-LOCK-PEG-01\", \"page\": \"\"}",
+ "found": true,
+ "answer": "Not certain — best guess: PW-LOCK-PEG-01",
+ "pages": [],
+ "model": "claude-haiku-5-5",
+ "seconds": 12.8,
+ "dollars": 0.0002202,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 995,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 42
+ }
+}

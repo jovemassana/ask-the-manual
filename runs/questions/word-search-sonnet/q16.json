@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"2 bar\", \"page\": \"Wrapper 1, Daily Checks\"}",
+ "found": true,
+ "answer": "2 bar",
+ "pages": [
+  "Wrapper 1, Daily Checks",
+  "Oven 2, Daily Checks",
+  "Compressor 2, Daily Checks",
+  "Wrapper 1, Starting the Wrapper",
+  "Cooling Tunnel 1, Daily Checks"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 10.6,
+ "dollars": 0.0097,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2329,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 38
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Compressor 2, Settings and Limits",
+  "Mixer 2, Settings and Limits",
+  "Compressor 1, Pressure and Temperature Settings",
+  "Mixer 2, Daily Checks",
+  "Cooling Tunnel 2, Settings and Limits"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 14.8,
+ "dollars": 0.010904,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2705,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

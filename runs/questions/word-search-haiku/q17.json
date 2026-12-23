@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"W2-517\", \"page\": \"Wrapper 2, Wear Parts\"}",
+ "found": true,
+ "answer": "W2-517",
+ "pages": [
+  "Wrapper 2, Wear Parts",
+  "Moulder 2, Wear Parts",
+  "Moulder 1, Spare Parts and Storage",
+  "Conveyor 2, Spare Parts and Storage",
+  "Cooling Tunnel 2, Wear Parts"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 10.8,
+ "dollars": 0.0005935,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2554,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 165
+ }
+}

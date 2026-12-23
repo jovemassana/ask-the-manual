@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"FS-02\", \"page\": \"Flour Sifter, Faults and Repairs\"}",
+ "found": true,
+ "answer": "FS-02",
+ "pages": "all",
+ "model": "claude-sonnet-5-5",
+ "seconds": 9.0,
+ "dollars": 0.0120269,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 861,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 40
+ }
+}

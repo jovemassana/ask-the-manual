@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"at least 1.2 m diameter\", \"page\": \"Oven 1, Spare Parts and Storage\"}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 10.8,
+ "dollars": 0.010782,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2577,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 47
+ },
+ "found": true,
+ "answer": "at least 1.2 m diameter",
+ "pages": [
+  "Oven 1, Spare Parts and Storage",
+  "Oven 2, Purpose and Main Data",
+  "Conveyor 2, Purpose and Main Data",
+  "Oven 1, Purpose and Main Data",
+  "Conveyor 2, Spare Parts and Storage"
+ ]
+}

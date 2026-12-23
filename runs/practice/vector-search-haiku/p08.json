@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Wrapper 2, Wear Parts",
+  "Oven 2, Settings and Limits",
+  "Mixer 2, Settings and Limits",
+  "Conveyor 3, Settings and Limits",
+  "Wrapper 1, Wear Parts"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 9.2,
+ "dollars": 0.0006065,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2724,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 123
+ }
+}

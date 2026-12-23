@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Flour Sifter, Settings and Limits",
+  "Mixer 2, Settings and Limits",
+  "Mixer 3, Settings and Limits",
+  "Mixer 1, Settings and Limits",
+  "Cooling Tunnel 2, Settings and Limits"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 16.1,
+ "dollars": 0.010576,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2623,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

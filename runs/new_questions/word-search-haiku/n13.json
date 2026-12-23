@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"within 10 mm\", \"page\": \"Moulder 1, Daily Check\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 9.7,
+ "dollars": 0.0005250000000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2529,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 38
+ },
+ "found": true,
+ "answer": "within 10 mm",
+ "pages": [
+  "Moulder 1, Daily Check",
+  "Moulder 1, Faults and Repairs",
+  "Moulder 2, Weekly and Monthly Care",
+  "Moulder 2, Starting the Moulder",
+  "Moulder 1, Settings and Limits"
+ ]
+}

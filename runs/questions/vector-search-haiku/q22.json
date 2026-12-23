@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"synthetic gear oil of grade ISO VG 220\", \"page\": \"Moulder 2, Lubrication\"}",
+ "found": true,
+ "answer": "synthetic gear oil of grade ISO VG 220",
+ "pages": [
+  "Moulder 2, Lubrication",
+  "Moulder 2, Purpose and Main Data",
+  "Wrapper 3, Lubrication",
+  "Moulder 1, Lubrication",
+  "Conveyor 4, Lubrication"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 9.0,
+ "dollars": 0.0005522,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2635,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 50
+ }
+}

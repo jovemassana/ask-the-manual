@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-haiku-5-5",
+ "seconds": 11.0,
+ "dollars": 0.0007758999999999999,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3660,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 87
+ },
+ "searches": [
+  "Cooling Tunnel 1 hood clearance height",
+  "Cooling Tunnel 1 hinged hood opening overhead space",
+  "biscuit cooling tunnel 1 canopy lift-up cover vertical clearance"
+ ],
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Cooling Tunnel 1, Purpose and Main Data",
+  "Cooling Tunnel 2, Purpose and Main Data",
+  "Cooling Tunnel 1, Cleaning",
+  "Cooling Tunnel 2, Starting the Tunnel",
+  "Cooling Tunnel 1, Checks Before Start"
+ ]
+}

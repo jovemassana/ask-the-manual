@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"synthetic PAO gear oil ISO VG 220\", \"page\": \"Mixer 3, Lubrication\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 7.5,
+ "dollars": 0.0006266,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2612,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 208
+ },
+ "found": true,
+ "answer": "synthetic PAO gear oil ISO VG 220",
+ "pages": [
+  "Mixer 3, Lubrication",
+  "Mixer 1, Lubrication",
+  "Moulder 2, Lubrication",
+  "Wrapper 3, Lubrication",
+  "Mixer 3, Daily Check"
+ ]
+}

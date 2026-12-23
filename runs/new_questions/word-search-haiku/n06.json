@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"20 kg\", \"page\": \"Chocolate Coater, Cleaning\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 8.6,
+ "dollars": 0.000528,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2544,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 38
+ },
+ "found": true,
+ "answer": "20 kg",
+ "pages": [
+  "Chocolate Coater, Cleaning",
+  "Chocolate Coater, Settings and Limits",
+  "Chocolate Coater, Spare Parts and Storage",
+  "Chocolate Coater, Weekly and Monthly Care",
+  "Chocolate Coater, Starting the Coater"
+ ]
+}

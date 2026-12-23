@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-haiku-5-5",
+ "seconds": 18.1,
+ "dollars": 0.0008332000000000001,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3574,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 236
+ },
+ "searches": [
+  "Conveyor 4 zone motor controller over-temperature fault code",
+  "Conveyor 4 VFD drive thermal trip alarm code",
+  "Conveyor 4 zone motor overtemp shutdown error"
+ ],
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Compressor 1, Pressure and Temperature Settings",
+  "Pallet Wrapper, Starting the Wrapper",
+  "Conveyor 4, Purpose and Main Data",
+  "Conveyor 2, Starting the Conveyor",
+  "Conveyor 4, Daily Check"
+ ]
+}

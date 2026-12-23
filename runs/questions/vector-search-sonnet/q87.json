@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Compressor 2, Purpose and Main Data",
+  "Compressor 2, Faults and Repairs",
+  "Oven 2, Settings and Limits",
+  "Pallet Wrapper, Starting the Wrapper",
+  "Compressor 2, Settings and Limits"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 9.5,
+ "dollars": 0.010664000000000002,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2645,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

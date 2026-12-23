@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-haiku-5-5",
+ "seconds": 8.5,
+ "dollars": 0.0005194,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2576,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ },
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Flour Sifter, Starting the Sifter",
+  "Flour Sifter, Stopping and Making Safe",
+  "Flour Sifter, Cleaning",
+  "Flour Sifter, Settings and Limits",
+  "Mixer 3, Purpose and Main Data"
+ ]
+}

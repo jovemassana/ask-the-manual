@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Conveyor 3, Gearbox and Bearing Lubrication",
+  "Conveyor 2, Lubrication",
+  "Conveyor 4, Lubrication",
+  "Compressor 2, Gearbox Lubrication",
+  "Wrapper 3, Lubrication"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 16.8,
+ "dollars": 0.010692,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2652,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

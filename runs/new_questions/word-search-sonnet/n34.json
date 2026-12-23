@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 9.7,
+ "dollars": 0.009996000000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2478,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ },
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Metal Detector, Lubrication",
+  "Metal Detector, Stopping and Making Safe",
+  "Metal Detector, Daily Checks",
+  "Metal Detector, Settings and Limits",
+  "Metal Detector, Cleaning"
+ ]
+}

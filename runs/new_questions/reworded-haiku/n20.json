@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"5 s\", \"page\": \"Mixer 2, Starting the Mixer\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 20.4,
+ "dollars": 0.0007798000000000001,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3612,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 114
+ },
+ "searches": [
+  "Mixer 2 slow fast switch drive restart delay after halt",
+  "Mixer 2 speed change time delay before drive restarts after stop",
+  "Mixer 2 high low speed changeover dwell time before motor starts"
+ ],
+ "found": true,
+ "answer": "5 s",
+ "pages": [
+  "Mixer 2, Starting the Mixer",
+  "Metal Detector, Settings and Limits",
+  "Mixer 1, Purpose and Main Data",
+  "Compressor 2, Stopping and Making Safe",
+  "Wrapper 3, Stopping and Making Safe"
+ ]
+}

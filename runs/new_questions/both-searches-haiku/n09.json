@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"0.25 L of food-grade synthetic polyglycol gear oil, ISO VG 220\", \"page\": \"Conveyor 4, Lubrication\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 7.6,
+ "dollars": 0.00018581,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 670,
+  "cache_read_input_tokens": 1961,
+  "output_tokens": 64
+ },
+ "found": true,
+ "answer": "0.25 L of food-grade synthetic polyglycol gear oil, ISO VG 220",
+ "pages": [
+  "Conveyor 4, Lubrication",
+  "Conveyor 4, Purpose and Main Data",
+  "Conveyor 3, Gearbox and Bearing Lubrication",
+  "Conveyor 4, Spare Parts and Storage",
+  "Conveyor 2, Lubrication"
+ ]
+}

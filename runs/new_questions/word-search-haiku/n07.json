@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"no more than 5 bar\", \"page\": \"Conveyor 1, Cleaning\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 6.8,
+ "dollars": 0.0006469000000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2731,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 201
+ },
+ "found": true,
+ "answer": "no more than 5 bar",
+ "pages": [
+  "Mixer 2, Settings and Limits",
+  "Conveyor 3, Cleaning",
+  "Conveyor 1, Cleaning",
+  "Compressor 1, Pressure and Temperature Settings",
+  "Conveyor 1, Belt Tension, Tracking and Limits"
+ ]
+}

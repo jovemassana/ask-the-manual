@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 12.0,
+ "dollars": 0.00966,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2394,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ },
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Chocolate Coater, Stopping and Making Safe",
+  "Conveyor 2, Stopping and Making Safe",
+  "Cooling Tunnel 1, Checks Before Start",
+  "Cooling Tunnel 1, Daily Checks",
+  "Chocolate Coater, Daily Checks"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 11.9,
+ "dollars": 0.010404,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2580,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ },
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Cooling Tunnel 2, Stopping and Making Safe",
+  "Wrapper 3, Stopping and Making Safe",
+  "Conveyor 3, Settings and Limits",
+  "Metal Detector, Stopping and Making Safe",
+  "Compressor 2, Spare Parts and Storage"
+ ]
+}

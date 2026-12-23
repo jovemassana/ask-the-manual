@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"30 minutes\", \"page\": \"Wrapper 3, Cleaning\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 12.4,
+ "dollars": 0.0008486,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3511,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 292
+ },
+ "searches": [
+  "Wrapper 3 washdown air-out time before sealing element power-up",
+  "Wrapper 3 post-washdown drying or ventilation period before heat seal bar energizing",
+  "Wrapper 3 sealer jaw/heating element restart after wet clean, required dry-off duration"
+ ],
+ "found": true,
+ "answer": "30 minutes",
+ "pages": [
+  "Wrapper 3, Settings and Limits",
+  "Wrapper 3, Stopping and Making Safe",
+  "Wrapper 3, Cleaning",
+  "Wrapper 2, Stopping and Making Safe",
+  "Wrapper 3, Weekly and Monthly Care"
+ ]
+}

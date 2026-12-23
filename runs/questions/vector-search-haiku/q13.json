@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"2 mm\", \"page\": \"Conveyor 3, Settings and Limits\"}",
+ "found": true,
+ "answer": "2 mm",
+ "pages": [
+  "Conveyor 3, Settings and Limits",
+  "Conveyor 3, Purpose and Main Data",
+  "Wrapper 3, Purpose and Main Data",
+  "Conveyor 3, Faults and Repairs",
+  "Conveyor 3, Wear Parts"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 10.4,
+ "dollars": 0.0006091,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2947,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 39
+ }
+}

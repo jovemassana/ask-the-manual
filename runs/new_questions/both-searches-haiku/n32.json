@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-haiku-5-5",
+ "seconds": 8.7,
+ "dollars": 0.0005474000000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2716,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ },
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Wrapper 2, Purpose and Main Data",
+  "Wrapper 3, Purpose and Main Data",
+  "Oven 3, Purpose and Main Data",
+  "Wrapper 1, Machine Overview and Main Data",
+  "Cooling Tunnel 2, Wear Parts"
+ ]
+}

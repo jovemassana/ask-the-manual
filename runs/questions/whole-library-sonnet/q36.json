@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"below 40 °C\", \"page\": \"Oven 1, Shutdown and Making Safe\"}",
+ "found": true,
+ "answer": "below 40 °C",
+ "pages": "all",
+ "model": "claude-sonnet-5-5",
+ "seconds": 7.7,
+ "dollars": 0.012048900000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 859,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 43
+ }
+}

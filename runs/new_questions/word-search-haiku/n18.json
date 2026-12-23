@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"ISO VG 320\", \"page\": \"Carton Erector, Lubrication\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 9.7,
+ "dollars": 0.0006125,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2659,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 161
+ },
+ "found": true,
+ "answer": "ISO VG 320",
+ "pages": [
+  "Carton Erector, Lubrication",
+  "Metal Detector, Lubrication",
+  "Carton Erector, Purpose and Main Data",
+  "Conveyor 3, Gearbox and Bearing Lubrication",
+  "Chocolate Coater, Lubrication"
+ ]
+}

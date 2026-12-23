@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"300 kHz\", \"page\": \"Metal Detector, Purpose and Main Data\"}",
+ "found": true,
+ "answer": "300 kHz",
+ "pages": [
+  "Metal Detector, Purpose and Main Data",
+  "Metal Detector, Cleaning",
+  "Metal Detector, Spare Parts and Storage",
+  "Metal Detector, Lubrication",
+  "Metal Detector, Starting the Detector"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 8.2,
+ "dollars": 0.0005233000000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2513,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 41
+ }
+}

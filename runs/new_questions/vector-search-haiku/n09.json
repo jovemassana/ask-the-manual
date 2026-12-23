@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"0.25 L\", \"page\": \"Conveyor 4, Lubrication\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 9.9,
+ "dollars": 0.0005454,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2631,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 38
+ },
+ "found": true,
+ "answer": "0.25 L",
+ "pages": [
+  "Conveyor 4, Lubrication",
+  "Conveyor 4, Purpose and Main Data",
+  "Conveyor 3, Gearbox and Bearing Lubrication",
+  "Conveyor 4, Spare Parts and Storage",
+  "Conveyor 2, Lubrication"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"the first 25 kg of dough\", \"page\": \"Mixer 3, Starting the Mixer\"}",
+ "found": true,
+ "answer": "the first 25 kg of dough",
+ "pages": [
+  "Mixer 3, Starting the Mixer",
+  "Moulder 1, Settings and Limits",
+  "Mixer 2, Daily Checks",
+  "Carton Erector, Cleaning",
+  "Metal Detector, Daily Checks"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 14.5,
+ "dollars": 0.0005673,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2453,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 153
+ }
+}

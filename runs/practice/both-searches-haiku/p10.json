@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"A44\", \"page\": \"Wrapper 2, Faults and Repairs\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 11.1,
+ "dollars": 0.0006637,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2590,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 291
+ },
+ "found": true,
+ "answer": "A44",
+ "pages": [
+  "Wrapper 2, Faults and Repairs",
+  "Pallet Wrapper, Starting the Wrapper",
+  "Wrapper 3, Weekly and Monthly Care",
+  "Pallet Wrapper, Cleaning",
+  "Compressor 1, Pressure and Temperature Settings"
+ ]
+}

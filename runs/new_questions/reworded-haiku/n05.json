@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"Hydraulic oil ISO VG 46\", \"page\": \"Oven 2, Lubrication\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 19.9,
+ "dollars": 0.0008004000000000002,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3655,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 138
+ },
+ "searches": [
+  "Oven 2 hydraulic tensioner power pack oil grade specification",
+  "Oven 2 tensioner hydraulic unit fluid type ISO VG viscosity",
+  "biscuit oven 2 tensioner power unit hydraulic oil lubrication chart"
+ ],
+ "found": true,
+ "answer": "Hydraulic oil ISO VG 46",
+ "pages": [
+  "Oven 2, Lubrication",
+  "Oven 3, Lubrication",
+  "Mixer 2, Lubrication",
+  "Oven 2, Stopping and Making Safe",
+  "Oven 1, Lubrication"
+ ]
+}

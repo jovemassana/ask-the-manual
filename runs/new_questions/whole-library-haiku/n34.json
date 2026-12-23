@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"E34\", \"page\": \"Metal Detector, Faults and Repairs\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 11.6,
+ "dollars": 0.00115359,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 880,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 319
+ },
+ "found": true,
+ "answer": "E34",
+ "pages": "all"
+}

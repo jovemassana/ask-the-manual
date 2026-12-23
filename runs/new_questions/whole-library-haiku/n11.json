@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"Synthetic gear oil, ISO VG 220, food-grade H1 synthetic gear oil\", \"page\": \"Wrapper 2, Lubrication\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 8.6,
+ "dollars": 0.00102549,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 872,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 66
+ },
+ "found": true,
+ "answer": "Synthetic gear oil, ISO VG 220, food-grade H1 synthetic gear oil",
+ "pages": "all"
+}

@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"2 mm\", \"page\": \"Flour Sifter, Purpose and Main Data\"}",
+ "found": true,
+ "answer": "2 mm",
+ "pages": [
+  "Flour Sifter, Daily Checks",
+  "Flour Sifter, Cleaning",
+  "Flour Sifter, Starting the Sifter",
+  "Flour Sifter, Purpose and Main Data",
+  "Flour Sifter, Wear Parts"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 8.9,
+ "dollars": 0.010714,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2575,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 41
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"2,000 L\", \"page\": \"Compressor 2, Purpose and Main Data\"}",
+ "found": true,
+ "answer": "2,000 L",
+ "pages": [
+  "Compressor 2, Cleaning",
+  "Mixer 2, Purpose and Main Data",
+  "Chocolate Coater, Cleaning",
+  "Compressor 2, Purpose and Main Data",
+  "Carton Erector, Purpose and Main Data"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 10.2,
+ "dollars": 0.011014,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2650,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 41
+ }
+}

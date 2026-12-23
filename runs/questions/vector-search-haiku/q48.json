@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"about 90 seconds\", \"page\": \"Wrapper 3, Starting the Machine\"}",
+ "found": true,
+ "answer": "about 90 seconds",
+ "pages": [
+  "Wrapper 3, Purpose and Main Data",
+  "Wrapper 3, Starting the Machine",
+  "Cooling Tunnel 1, Starting the Tunnel",
+  "Conveyor 4, Starting the Line",
+  "Pallet Wrapper, Starting the Wrapper"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 13.1,
+ "dollars": 0.0005748000000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2533,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 136
+ }
+}

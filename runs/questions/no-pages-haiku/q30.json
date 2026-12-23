@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": false, \"answer\": \"about 5 seconds\", \"page\": \"\"}",
+ "found": false,
+ "answer": "about 5 seconds",
+ "pages": [],
+ "model": "claude-haiku-5-5",
+ "seconds": 12.8,
+ "dollars": 0.0003354,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 986,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 276
+ }
+}

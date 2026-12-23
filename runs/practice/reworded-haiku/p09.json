@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"56 A\", \"page\": \"Mixer 1, Settings and Limits\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 13.1,
+ "dollars": 0.0009010000000000001,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3648,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 342
+ },
+ "searches": [
+  "motor thermal overload trip setting Mixer 1 amps",
+  "motor overload relay FLA setpoint Mixer 1",
+  "mixer 1 motor overload heater element rating A"
+ ],
+ "found": true,
+ "answer": "56 A",
+ "pages": [
+  "Mixer 3, Settings and Limits",
+  "Mixer 1, Settings and Limits",
+  "Mixer 2, Settings and Limits",
+  "Mixer 1, Faults and Repairs",
+  "Mixer 1, Purpose and Main Data"
+ ]
+}

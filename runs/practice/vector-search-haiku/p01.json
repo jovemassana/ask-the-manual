@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Mixer 1, Daily Checks",
+  "Mixer 2, Weekly and Monthly Care",
+  "Mixer 1, Purpose and Main Data",
+  "Mixer 1, Wear Parts",
+  "Mixer 2, Purpose and Main Data"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 8.6,
+ "dollars": 0.0006081000000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2687,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 141
+ }
+}

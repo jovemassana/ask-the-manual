@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"150 mm\", \"page\": \"Moulder 1, Starting the Moulder\"}",
+ "found": true,
+ "answer": "150 mm",
+ "pages": [
+  "Moulder 1, Purpose and Main Data",
+  "Moulder 1, Starting the Moulder",
+  "Moulder 2, Purpose and Main Data",
+  "Conveyor 1, Purpose and Main Data",
+  "Moulder 2, Settings and Limits"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 7.9,
+ "dollars": 0.011426,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2758,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 39
+ }
+}

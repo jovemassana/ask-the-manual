@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"no more than 50 °C\", \"page\": \"Moulder 1, Cleaning\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 13.5,
+ "dollars": 0.0006486,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2457,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 314
+ },
+ "found": true,
+ "answer": "no more than 50 °C",
+ "pages": [
+  "Mixer 2, Cleaning",
+  "Mixer 1, Cleaning",
+  "Moulder 2, Cleaning",
+  "Moulder 1, Cleaning",
+  "Wrapper 1, Cleaning"
+ ]
+}

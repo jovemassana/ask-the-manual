@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"120 N·m\", \"page\": \"Compressor 1, Drive Belts and Wear Parts\"}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 9.6,
+ "dollars": 0.011014,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2640,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 45
+ },
+ "found": true,
+ "answer": "120 N·m",
+ "pages": [
+  "Compressor 1, Drive Belts and Wear Parts",
+  "Compressor 1, Daily Checks",
+  "Compressor 1, Stopping and Making Safe",
+  "Compressor 1, Purpose and Main Data",
+  "Oven 1, Weekly and Monthly Care"
+ ]
+}

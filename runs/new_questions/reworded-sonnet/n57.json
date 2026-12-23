@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 15.3,
+ "dollars": 0.015634000000000002,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3619,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 115
+ },
+ "searches": [
+  "Cooling Tunnel 1 required overhead clearance for opening hinged hood sections",
+  "Cooling Conveyor 1 minimum headroom clearance above machine for lifting hinged covers or lids",
+  "Cooling Tunnel 1 installation dimensions vertical space ceiling height hood swing opening"
+ ],
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Cooling Tunnel 1, Purpose and Main Data",
+  "Cooling Tunnel 2, Purpose and Main Data",
+  "Cooling Tunnel 1, Cleaning",
+  "Cooling Tunnel 1, Checks Before Start",
+  "Cooling Tunnel 2, Starting the Tunnel"
+ ]
+}

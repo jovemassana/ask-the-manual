@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"20 kg test weight\", \"page\": \"Mixer 3, Weekly and Monthly Care\"}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 9.3,
+ "dollars": 0.0120809,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 862,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 45
+ },
+ "found": true,
+ "answer": "20 kg test weight",
+ "pages": "all"
+}

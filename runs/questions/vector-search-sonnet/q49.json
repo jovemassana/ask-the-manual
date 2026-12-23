@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"180 ms\", \"page\": \"Metal Detector, Settings and Limits\"}",
+ "found": true,
+ "answer": "180 ms",
+ "pages": [
+  "Metal Detector, Purpose and Main Data",
+  "Metal Detector, Settings and Limits",
+  "Metal Detector, Starting the Detector",
+  "Metal Detector, Stopping and Making Safe",
+  "Metal Detector, Faults and Repairs"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 12.4,
+ "dollars": 0.010536,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2538,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 38
+ }
+}

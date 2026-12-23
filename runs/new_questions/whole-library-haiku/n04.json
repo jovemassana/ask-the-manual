@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"at least 1.2 m diameter\", \"page\": \"Oven 1, Spare Parts and Storage\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 7.6,
+ "dollars": 0.00113399,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 877,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 281
+ },
+ "found": true,
+ "answer": "at least 1.2 m diameter",
+ "pages": "all"
+}

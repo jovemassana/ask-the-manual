@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Chocolate Coater, Lubrication",
+  "Conveyor 3, Purpose and Main Data",
+  "Chocolate Coater, Weekly and Monthly Care",
+  "Chocolate Coater, Purpose and Main Data",
+  "Chocolate Coater, Starting the Coater"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 17.6,
+ "dollars": 0.01064,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2639,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

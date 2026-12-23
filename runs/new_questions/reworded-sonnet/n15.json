@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"CT2-1045\", \"page\": \"Cooling Tunnel 2, Wear Parts\"}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 16.3,
+ "dollars": 0.015924,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3649,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 132
+ },
+ "searches": [
+  "Cooling Tunnel 2 belt tracking sensor part number",
+  "Cooling Tunnel 2 conveyor belt alignment sensor spare parts list",
+  "Cooling Tunnel 2 belt steering sensor edge detector replacement parts"
+ ],
+ "found": true,
+ "answer": "CT2-1045",
+ "pages": [
+  "Cooling Tunnel 2, Wear Parts",
+  "Cooling Tunnel 2, Spare Parts and Storage",
+  "Cooling Tunnel 1, Spare Parts and Storage",
+  "Cooling Tunnel 1, Faults and Repairs",
+  "Cooling Tunnel 1, Wear Parts"
+ ]
+}

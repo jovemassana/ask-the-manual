@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Metal Detector, Purpose and Main Data",
+  "Metal Detector, Weekly and Monthly Care",
+  "Metal Detector, Settings and Limits",
+  "Conveyor 1, Weekly and Monthly Care",
+  "Metal Detector, Stopping and Making Safe"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 10.2,
+ "dollars": 0.0005286000000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2622,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

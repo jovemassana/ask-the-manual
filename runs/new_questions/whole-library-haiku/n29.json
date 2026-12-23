@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"2 mm\", \"page\": \"Carton Erector, Settings and Limits\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 8.4,
+ "dollars": 0.00101369,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 883,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 38
+ },
+ "found": true,
+ "answer": "2 mm",
+ "pages": "all"
+}

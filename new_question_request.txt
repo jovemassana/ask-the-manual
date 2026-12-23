@@ -1,0 +1,21 @@
+Below are the maintenance manuals of four machines of an invented biscuit factory. Write 10 questions that the factory's mechanics could ask an AI that has all manuals. We use them to test how well the AI finds the answer.
+
+Three of kind "same words": the question uses the words of the manual for the thing it asks about.
+Four of kind "own words": the question describes the thing the way a mechanic would say it on the shop floor. It must not use the manual's own name for the part, setting or fault. Somebody who knows the machine must still see that only one value can be meant.
+Three of kind "not there": a sensible question about one of these machines whose answer is NOT in that machine's manual. For at least one of the three, the manual of another machine does give that kind of value. For the others, no manual gives it.
+
+Rules for all 10:
+- Name the machine in every question, as in the title of its manual.
+- Use all four machines, and many different sections.
+- The answer is one short value: a number with its unit, a part number, an alarm code or an oil type. Never yes or no, never a list, never a range of two values.
+- Exactly one value in that machine's manual is right. If the manual gives two values that could fit, choose another question.
+- One sentence per question, plain English, no hint about where the answer stands.
+
+Answer with a JSON list of 10 objects and nothing else:
+{"kind": "same words", "machine": "...", "question": "...", "answer": "<the value, copied from the manual>", "heading": "<heading of the section>", "proof": "<the sentence that gives the answer, copied letter by letter>"}
+For the kind "not there": "answer", "heading" and "proof" are empty, and add "other": "<name of the machine whose manual does give that kind of value, or empty>".
+
+These questions exist already. Ask about other things:
+(here stood the 15 questions that the first request gave for these four machines)
+
+THE MANUALS

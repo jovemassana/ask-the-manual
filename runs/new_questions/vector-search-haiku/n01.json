@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"140 °C winding temperature\", \"page\": \"Mixer 1, Settings and Limits\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 7.8,
+ "dollars": 0.0005401000000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2592,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 43
+ },
+ "found": true,
+ "answer": "140 °C winding temperature",
+ "pages": [
+  "Mixer 1, Settings and Limits",
+  "Mixer 1, Purpose and Main Data",
+  "Mixer 3, Settings and Limits",
+  "Conveyor 2, Settings and Operating Limits",
+  "Mixer 2, Settings and Limits"
+ ]
+}

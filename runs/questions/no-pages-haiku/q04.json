@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": false, \"answer\": \"1000 gauss\", \"page\": \"\"}",
+ "found": false,
+ "answer": "1000 gauss",
+ "pages": [],
+ "model": "claude-haiku-5-5",
+ "seconds": 15.9,
+ "dollars": 0.0003755,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 984,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 357
+ }
+}

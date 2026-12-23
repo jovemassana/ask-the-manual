@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"4 min\", \"page\": \"Compressor 1, Pressure and Temperature Settings\"}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 16.5,
+ "dollars": 0.01549,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3588,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 113
+ },
+ "searches": [
+  "Compressor 1 no-load run time before automatic shutdown",
+  "Compressor 1 unloaded running time auto stop timer setting",
+  "Compressor 1 idle timer delay stop when air demand absent"
+ ],
+ "found": true,
+ "answer": "4 min",
+ "pages": [
+  "Compressor 2, Starting the Compressor",
+  "Compressor 1, Starting the Compressor",
+  "Compressor 2, Spare Parts and Storage",
+  "Compressor 1, Pressure and Temperature Settings",
+  "Metal Detector, Settings and Limits"
+ ]
+}

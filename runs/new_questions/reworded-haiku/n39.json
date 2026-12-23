@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-haiku-5-5",
+ "seconds": 12.4,
+ "dollars": 0.0008162,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3634,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 178
+ },
+ "searches": [
+  "Compressor 1 idle timeout auto shutdown",
+  "Air compressor 1 unload delay no demand stop",
+  "Compressor No. 1 standby time before automatic stop"
+ ],
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Compressor 2, Spare Parts and Storage",
+  "Compressor 2, Starting the Compressor",
+  "Compressor 2, Cleaning",
+  "Compressor 1, Purpose and Main Data",
+  "Compressor 2, Stopping and Making Safe"
+ ]
+}

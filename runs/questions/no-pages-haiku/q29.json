@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"TURNTABLE HOME TIMEOUT\", \"page\": \"\"}",
+ "found": true,
+ "answer": "TURNTABLE HOME TIMEOUT",
+ "pages": [],
+ "model": "claude-haiku-5-5",
+ "seconds": 14.1,
+ "dollars": 0.0002159,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 986,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 37
+ }
+}

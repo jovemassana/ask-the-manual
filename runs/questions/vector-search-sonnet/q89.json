@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Pallet Wrapper, Weekly and Monthly Care",
+  "Pallet Wrapper, Daily Checks",
+  "Pallet Wrapper, Starting the Wrapper",
+  "Pallet Wrapper, Purpose and Main Data",
+  "Pallet Wrapper, Settings and Limits"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 6.9,
+ "dollars": 0.010468,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2596,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

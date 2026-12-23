@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"warm water at no more than 50 °C\", \"page\": \"Moulder 1, Cleaning\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 13.4,
+ "dollars": 0.0008297000000000001,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3484,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 265
+ },
+ "searches": [
+  "Moulder 1 wash water temperature maximum biscuit pocket scrubbing",
+  "Moulder 1 cleaning solution temperature limit pocket wash",
+  "Moulder 1 hot water rinse max temp sanitation procedure"
+ ],
+ "found": true,
+ "answer": "warm water at no more than 50 °C",
+ "pages": [
+  "Moulder 2, Cleaning",
+  "Mixer 2, Cleaning",
+  "Conveyor 1, Cleaning",
+  "Moulder 1, Cleaning",
+  "Mixer 1, Cleaning"
+ ]
+}

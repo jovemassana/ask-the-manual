@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": false, \"answer\": \"5 kg\", \"page\": \"\"}",
+ "found": false,
+ "answer": "5 kg",
+ "pages": [],
+ "model": "claude-haiku-5-5",
+ "seconds": 15.7,
+ "dollars": 0.00031600000000000004,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 984,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 238
+ }
+}

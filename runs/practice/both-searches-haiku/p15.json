@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-haiku-5-5",
+ "seconds": 8.9,
+ "dollars": 0.0005192,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2575,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ },
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Wrapper 2, Weekly and Monthly Care",
+  "Wrapper 3, Lubrication",
+  "Wrapper 2, Faults and Repairs",
+  "Wrapper 2, Cleaning",
+  "Wrapper 3, Stopping and Making Safe"
+ ]
+}

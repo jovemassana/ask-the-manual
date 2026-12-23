@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-haiku-5-5",
+ "seconds": 13.3,
+ "dollars": 0.0009129,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3580,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 393
+ },
+ "searches": [
+  "Moulder 2 motor controller discharge time after power off",
+  "Moulder 2 DC bus capacitor residual voltage bleed-down",
+  "Moulder 2 drive lockout wait time before opening enclosure"
+ ],
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Wrapper 3, Stopping and Making Safe",
+  "Moulder 2, Starting the Moulder",
+  "Moulder 2, Purpose and Main Data",
+  "Compressor 2, Stopping and Making Safe",
+  "Metal Detector, Stopping and Making Safe"
+ ]
+}

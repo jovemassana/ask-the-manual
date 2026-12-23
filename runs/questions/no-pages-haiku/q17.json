@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": false, \"answer\": \"PTFE-GS-W2-001\", \"page\": \"\"}",
+ "found": false,
+ "answer": "PTFE-GS-W2-001",
+ "pages": [],
+ "model": "claude-haiku-5-5",
+ "seconds": 10.5,
+ "dollars": 0.00041240000000000005,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 981,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 432
+ }
+}

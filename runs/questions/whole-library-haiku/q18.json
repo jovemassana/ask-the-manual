@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"Warm water at 45 °C\", \"page\": \"Wrapper 3, Cleaning\"}",
+ "found": true,
+ "answer": "Warm water at 45 °C",
+ "pages": "all",
+ "model": "claude-haiku-5-5",
+ "seconds": 8.2,
+ "dollars": 0.0010153900000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 879,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 43
+ }
+}

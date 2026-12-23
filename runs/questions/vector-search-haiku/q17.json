@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Wrapper 2, Purpose and Main Data",
+  "Wrapper 3, Purpose and Main Data",
+  "Wrapper 1, Starting the Wrapper",
+  "Wrapper 1, Spare Parts and Storage",
+  "Wrapper 3, Spare Parts and Storage"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 8.3,
+ "dollars": 0.0005236,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2597,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

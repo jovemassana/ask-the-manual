@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"M3-DP-015\", \"page\": \"Mixer 3, Wear Parts\"}",
+ "found": true,
+ "answer": "M3-DP-015",
+ "pages": [
+  "Mixer 3, Wear Parts",
+  "Mixer 3, Spare Parts and Storage",
+  "Cooling Tunnel 2, Wear Parts",
+  "Mixer 3, Lubrication",
+  "Moulder 2, Wear Parts"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 7.7,
+ "dollars": 0.010588,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2546,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 40
+ }
+}

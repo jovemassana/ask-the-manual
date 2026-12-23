@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"A44\", \"page\": \"Wrapper 2, Faults and Repairs\"}",
+ "found": true,
+ "answer": "A44",
+ "pages": [
+  "Compressor 1, Pressure and Temperature Settings",
+  "Pallet Wrapper, Starting the Wrapper",
+  "Wrapper 2, Faults and Repairs",
+  "Conveyor 1, Lubrication",
+  "Cooling Tunnel 1, Settings and Limits"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 10.4,
+ "dollars": 0.0006820000000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2644,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 306
+ }
+}

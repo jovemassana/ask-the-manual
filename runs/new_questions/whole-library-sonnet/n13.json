@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"10 mm\", \"page\": \"Moulder 1, Daily Check\"}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 7.7,
+ "dollars": 0.011954900000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 853,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 36
+ },
+ "found": true,
+ "answer": "10 mm",
+ "pages": "all"
+}

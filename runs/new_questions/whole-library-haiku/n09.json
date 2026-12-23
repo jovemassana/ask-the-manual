@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"0.25 L\", \"page\": \"Conveyor 4, Lubrication\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 10.7,
+ "dollars": 0.0011263900000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 874,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 267
+ },
+ "found": true,
+ "answer": "0.25 L",
+ "pages": "all"
+}

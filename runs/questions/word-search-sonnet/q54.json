@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Cooling Tunnel 1, Settings and Limits",
+  "Compressor 1, Pressure and Temperature Settings",
+  "Cooling Tunnel 1, Starting the Tunnel",
+  "Conveyor 3, Stopping and Making Safe",
+  "Cooling Tunnel 2, Starting the Tunnel"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 7.0,
+ "dollars": 0.010292,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2552,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

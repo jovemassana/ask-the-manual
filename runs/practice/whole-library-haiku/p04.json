@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"Set pressure 8.6 bar\", \"page\": \"Compressor 1, Pressure and Temperature Settings\"}",
+ "found": true,
+ "answer": "Set pressure 8.6 bar",
+ "pages": "all",
+ "model": "claude-haiku-5-5",
+ "seconds": 12.4,
+ "dollars": 0.0010169900000000002,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 867,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 51
+ }
+}

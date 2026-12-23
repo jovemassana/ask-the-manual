@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"Part number is not given for the thermostatic valve insert. The manual only says: \\\"If the oil stays hot with a clean cooler, replace the thermostatic valve insert.\\\"\", \"page\": \"Compressor 1, Faults and Repairs\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 6.8,
+ "dollars": 0.00103849,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 872,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 92
+ },
+ "found": true,
+ "answer": "Part number is not given for the thermostatic valve insert. The manual only says: \"If the oil stays hot with a clean cooler, replace the thermostatic valve insert.\"",
+ "pages": "all"
+}

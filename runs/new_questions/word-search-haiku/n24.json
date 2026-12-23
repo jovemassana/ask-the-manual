@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-haiku-5-5",
+ "seconds": 8.4,
+ "dollars": 0.0006011,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2687,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 127
+ },
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Oven 3, Purpose and Main Data",
+  "Oven 1, Purpose and Main Data",
+  "Cooling Tunnel 2, Settings and Limits",
+  "Oven 3, Lubrication",
+  "Conveyor 4, Purpose and Main Data"
+ ]
+}

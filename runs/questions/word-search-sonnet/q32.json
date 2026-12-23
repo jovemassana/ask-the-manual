@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Moulder 2, Stopping and Making Safe",
+  "Compressor 2, Weekly and Monthly Care",
+  "Conveyor 2, Cleaning",
+  "Metal Detector, Cleaning",
+  "Chocolate Coater, Stopping and Making Safe"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 8.5,
+ "dollars": 0.010308000000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2556,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

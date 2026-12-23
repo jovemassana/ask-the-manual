@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 14.6,
+ "dollars": 0.015698,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3660,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 105
+ },
+ "searches": [
+  "Cooling Tunnel 2 conveyor belt maximum load capacity kg per square metre",
+  "Cooling Tunnel 2 technical specifications permissible product weight on belt",
+  "Cooling Tunnel 2 belt loading limit maximum weight per metre of conveyor"
+ ],
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Cooling Tunnel 1, Settings and Limits",
+  "Cooling Tunnel 1, Purpose and Main Data",
+  "Conveyor 3, Purpose and Main Data",
+  "Cooling Tunnel 2, Purpose and Main Data",
+  "Cooling Tunnel 1, Starting the Tunnel"
+ ]
+}

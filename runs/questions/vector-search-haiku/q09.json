@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"20 m\", \"page\": \"Oven 3, Purpose and Main Data\"}",
+ "found": true,
+ "answer": "20 m",
+ "pages": [
+  "Oven 3, Purpose and Main Data",
+  "Oven 3, Settings and Limits",
+  "Oven 1, Purpose and Main Data",
+  "Oven 3, Starting the Oven",
+  "Oven 3, Stopping and Making Safe"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 10.3,
+ "dollars": 0.0005903,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2508,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 177
+ }
+}

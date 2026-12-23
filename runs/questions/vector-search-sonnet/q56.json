@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Conveyor 4, Cleaning",
+  "Cooling Tunnel 1, Checks Before Start",
+  "Metal Detector, Stopping and Making Safe",
+  "Cooling Tunnel 2, Stopping and Making Safe",
+  "Conveyor 3, Settings and Limits"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 9.0,
+ "dollars": 0.010280000000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2549,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"10 mm\", \"page\": \"Moulder 1, Daily Check\"}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 17.8,
+ "dollars": 0.015019999999999999,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3468,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 114
+ },
+ "searches": [
+  "Moulder 1 web edge tracking tolerance from centre line",
+  "Moulder 1 dough sheet edge alignment permissible deviation centreline",
+  "Moulder 1 belt web guide edge position limit mm of centre"
+ ],
+ "found": true,
+ "answer": "10 mm",
+ "pages": [
+  "Moulder 1, Daily Check",
+  "Moulder 1, Faults and Repairs",
+  "Moulder 2, Starting the Moulder",
+  "Moulder 1, Settings and Limits",
+  "Moulder 1, Cleaning"
+ ]
+}

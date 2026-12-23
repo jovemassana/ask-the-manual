@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"ISO VG 46 air compressor oil\", \"page\": \"\"}",
+ "found": true,
+ "answer": "ISO VG 46 air compressor oil",
+ "pages": [],
+ "model": "claude-haiku-5-5",
+ "seconds": 10.1,
+ "dollars": 0.0002122,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 975,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 34
+ }
+}

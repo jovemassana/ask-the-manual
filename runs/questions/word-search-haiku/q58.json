@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Compressor 2, Purpose and Main Data",
+  "Compressor 1, Pressure and Temperature Settings",
+  "Pallet Wrapper, Starting the Wrapper",
+  "Compressor 1, Starting the Compressor",
+  "Cooling Tunnel 1, Settings and Limits"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 12.6,
+ "dollars": 0.0005805,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2649,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 101
+ }
+}

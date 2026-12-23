@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Wrapper 3, Lubrication",
+  "Oven 2, Lubrication",
+  "Cooling Tunnel 1, Lubrication",
+  "Mixer 3, Daily Check",
+  "Pallet Wrapper, Lubrication"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 9.8,
+ "dollars": 0.0005334,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2646,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

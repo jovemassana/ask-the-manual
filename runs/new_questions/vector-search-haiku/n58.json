@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-haiku-5-5",
+ "seconds": 6.7,
+ "dollars": 0.000585,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2744,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 72
+ },
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Compressor 2, Purpose and Main Data",
+  "Compressor 1, Purpose and Main Data",
+  "Compressor 2, Starting the Compressor",
+  "Compressor 2, Settings and Limits",
+  "Compressor 1, Pressure and Temperature Settings"
+ ]
+}

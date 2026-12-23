@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"20 kg\", \"page\": \"Chocolate Coater, Cleaning\"}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 16.1,
+ "dollars": 0.015816,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3602,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 140
+ },
+ "searches": [
+  "Chocolate Coater flush pump and pipes with warm cocoa butter quantity",
+  "Chocolate Coater purge pump and lines with melted cocoa butter volume litres",
+  "Chocolate Enrober cleaning procedure pump and pipework rinse with liquid cocoa butter amount"
+ ],
+ "found": true,
+ "answer": "20 kg",
+ "pages": [
+  "Chocolate Coater, Cleaning",
+  "Chocolate Coater, Purpose and Main Data",
+  "Chocolate Coater, Weekly and Monthly Care",
+  "Chocolate Coater, Starting the Coater",
+  "Chocolate Coater, Settings and Limits"
+ ]
+}

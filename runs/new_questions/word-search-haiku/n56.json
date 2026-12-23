@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-haiku-5-5",
+ "seconds": 7.8,
+ "dollars": 0.0006071,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2742,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 117
+ },
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Moulder 2, Purpose and Main Data",
+  "Moulder 1, Starting the Moulder",
+  "Compressor 1, Purpose and Main Data",
+  "Moulder 2, Starting the Moulder",
+  "Cooling Tunnel 2, Purpose and Main Data"
+ ]
+}

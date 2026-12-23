@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"6 bar\", \"page\": \"Conveyor 4, Daily Check\"}",
+ "found": true,
+ "answer": "6 bar",
+ "pages": "all",
+ "model": "claude-sonnet-5-5",
+ "seconds": 9.3,
+ "dollars": 0.012810900000000002,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 857,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 120
+ }
+}

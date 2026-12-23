@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Pallet Wrapper, Starting the Wrapper",
+  "Pallet Wrapper, Stopping and Making Safe",
+  "Pallet Wrapper, Purpose and Main Data",
+  "Pallet Wrapper, Daily Checks",
+  "Pallet Wrapper, Weekly and Monthly Care"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 14.7,
+ "dollars": 0.010292,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2552,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

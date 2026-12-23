@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"0.25 L\", \"page\": \"Conveyor 4, Lubrication\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 19.1,
+ "dollars": 0.0009238,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3662,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 382
+ },
+ "searches": [
+  "Conveyor 4 servo gear motor oil fill capacity",
+  "Conveyor 4 gearbox lubricant quantity servo motor",
+  "Conveyor 4 gear reducer oil volume servo drive unit"
+ ],
+ "found": true,
+ "answer": "0.25 L",
+ "pages": [
+  "Conveyor 4, Lubrication",
+  "Conveyor 4, Purpose and Main Data",
+  "Conveyor 3, Gearbox and Bearing Lubrication",
+  "Conveyor 4, Spare Parts and Storage",
+  "Wrapper 3, Lubrication"
+ ]
+}

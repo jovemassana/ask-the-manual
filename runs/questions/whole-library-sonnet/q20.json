@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"ISO VG 68 chain oil (food-grade H1), brushed on a light coat every 80 running hours\", \"page\": \"Wrapper 1, Lubrication\"}",
+ "found": true,
+ "answer": "ISO VG 68 chain oil (food-grade H1), brushed on a light coat every 80 running hours",
+ "pages": "all",
+ "model": "claude-sonnet-5-5",
+ "seconds": 12.2,
+ "dollars": 0.012258900000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 849,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 68
+ }
+}

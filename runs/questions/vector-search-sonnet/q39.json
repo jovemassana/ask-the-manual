@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Oven 3, Purpose and Main Data",
+  "Oven 3, Spare Parts and Storage",
+  "Oven 1, Spare Parts and Storage",
+  "Oven 2, Spare Parts and Storage",
+  "Wrapper 1, Faults and Repairs"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 8.9,
+ "dollars": 0.010092,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2502,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

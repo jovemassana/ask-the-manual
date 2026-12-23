@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"2,000 L\", \"page\": \"Compressor 2, Purpose and Main Data\"}",
+ "found": true,
+ "answer": "2,000 L",
+ "pages": "all",
+ "model": "claude-haiku-5-5",
+ "seconds": 12.4,
+ "dollars": 0.00110349,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 872,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 222
+ }
+}

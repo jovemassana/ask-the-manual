@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Cooling Tunnel 1, Faults and Repairs",
+  "Cooling Tunnel 1, Checks Before Start",
+  "Oven 2, Stopping and Making Safe",
+  "Oven 2, Faults and Repairs",
+  "Cooling Tunnel 2, Settings and Limits"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 9.3,
+ "dollars": 0.0005988,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2633,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 144
+ }
+}

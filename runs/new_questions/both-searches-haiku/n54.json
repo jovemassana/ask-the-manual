@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-haiku-5-5",
+ "seconds": 11.4,
+ "dollars": 0.0005786,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2607,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 114
+ },
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Metal Detector, Purpose and Main Data",
+  "Metal Detector, Wear Parts",
+  "Conveyor 4, Purpose and Main Data",
+  "Metal Detector, Spare Parts and Storage",
+  "Metal Detector, Starting the Detector"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Mixer 1, Lubrication",
+  "Cooling Tunnel 2, Settings and Limits",
+  "Oven 2, Starting the Oven",
+  "Compressor 1, Stopping and Making Safe",
+  "Pallet Wrapper, Starting the Wrapper"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 9.7,
+ "dollars": 0.010176000000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2523,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

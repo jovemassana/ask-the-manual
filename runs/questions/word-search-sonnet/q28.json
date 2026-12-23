@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"24 h\", \"page\": \"Carton Erector, Spare Parts and Storage\"}",
+ "found": true,
+ "answer": "24 h",
+ "pages": [
+  "Carton Erector, Spare Parts and Storage",
+  "Carton Erector, Daily Checks",
+  "Carton Erector, Weekly and Monthly Care",
+  "Carton Erector, Faults and Repairs",
+  "Conveyor 4, Purpose and Main Data"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 9.2,
+ "dollars": 0.010416,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2503,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 40
+ }
+}

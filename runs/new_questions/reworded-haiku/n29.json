@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"3 mm on each side\", \"page\": \"Conveyor 3, Settings and Limits\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 19.0,
+ "dollars": 0.0008941999999999999,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3734,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 294
+ },
+ "searches": [
+  "Conveyor 3 edge rail clearance from product",
+  "Conveyor 3 side guide adjustment gap to product",
+  "Conveyor 3 guide rail spacing product width tolerance"
+ ],
+ "found": true,
+ "answer": "3 mm on each side",
+ "pages": [
+  "Conveyor 3, Settings and Limits",
+  "Conveyor 3, Purpose and Main Data",
+  "Conveyor 2, Daily Checks",
+  "Conveyor 3, Cleaning",
+  "Conveyor 3, Faults and Repairs"
+ ]
+}

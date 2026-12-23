@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"E04\", \"page\": \"Pallet Wrapper, Starting the Wrapper\"}",
+ "found": true,
+ "answer": "E04",
+ "pages": [
+  "Pallet Wrapper, Starting the Wrapper",
+  "Pallet Wrapper, Stopping and Making Safe",
+  "Pallet Wrapper, Settings and Limits",
+  "Pallet Wrapper, Daily Checks",
+  "Pallet Wrapper, Weekly and Monthly Care"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 8.5,
+ "dollars": 0.010654,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2560,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 41
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 13.8,
+ "dollars": 0.015078000000000001,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3470,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 119
+ },
+ "searches": [
+  "Wrapper 3 post-washdown drying time before energizing heat sealing jaws",
+  "Wrapper 3 cleaning wet-down procedure wait period before switching on sealer bars heaters",
+  "Wrapper 3 sanitation hose-down dry-out interval before re-energizing end seal and fin seal heater elements"
+ ],
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Wrapper 3, Stopping and Making Safe",
+  "Wrapper 3, Settings and Limits",
+  "Wrapper 2, Spare Parts and Storage",
+  "Pallet Wrapper, Cleaning",
+  "Compressor 2, Spare Parts and Storage"
+ ]
+}

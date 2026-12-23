@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"within 0.5 °C\", \"page\": \"Chocolate Coater, Daily Checks\"}",
+ "found": true,
+ "answer": "within 0.5 °C",
+ "pages": [
+  "Chocolate Coater, Settings and Limits",
+  "Chocolate Coater, Purpose and Main Data",
+  "Chocolate Coater, Daily Checks",
+  "Chocolate Coater, Starting the Coater",
+  "Cooling Tunnel 2, Starting the Tunnel"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 7.7,
+ "dollars": 0.010678,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2561,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 43
+ }
+}

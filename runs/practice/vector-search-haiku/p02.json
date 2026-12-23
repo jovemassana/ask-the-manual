@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"E03, bowl not locked\", \"page\": \"Mixer 1, Faults and Repairs, Alarm E03, bowl not locked\"}",
+ "found": true,
+ "answer": "E03, bowl not locked",
+ "pages": [
+  "Mixer 1, Faults and Repairs",
+  "Mixer 1, Stopping and Making Safe",
+  "Mixer 1, Starting the Mixer",
+  "Mixer 2, Stopping and Making Safe",
+  "Mixer 1, Purpose and Main Data"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 7.6,
+ "dollars": 0.0005398,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2553,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 58
+ }
+}

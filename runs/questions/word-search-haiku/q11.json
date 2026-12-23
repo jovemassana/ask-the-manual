@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"10 minutes\", \"page\": \"Conveyor 1, Cleaning\"}",
+ "found": true,
+ "answer": "10 minutes",
+ "pages": [
+  "Conveyor 1, Cleaning",
+  "Mixer 2, Cleaning",
+  "Cooling Tunnel 2, Cleaning",
+  "Conveyor 2, Starting the Conveyor",
+  "Mixer 2, Settings and Limits"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 11.1,
+ "dollars": 0.0005386000000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2597,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 38
+ }
+}

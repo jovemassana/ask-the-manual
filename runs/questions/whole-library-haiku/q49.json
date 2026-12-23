@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"180 ms\", \"page\": \"Metal Detector, Settings and Limits\"}",
+ "found": true,
+ "answer": "180 ms",
+ "pages": "all",
+ "model": "claude-haiku-5-5",
+ "seconds": 11.8,
+ "dollars": 0.00114819,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 883,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 307
+ }
+}

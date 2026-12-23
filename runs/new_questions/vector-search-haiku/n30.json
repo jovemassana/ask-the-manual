@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"A444\", \"page\": \"Conveyor 4, Faults and Repairs\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 9.2,
+ "dollars": 0.0006283,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2608,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 213
+ },
+ "found": true,
+ "answer": "A444",
+ "pages": [
+  "Conveyor 4, Faults and Repairs",
+  "Conveyor 4, Purpose and Main Data",
+  "Conveyor 4, Spare Parts and Storage",
+  "Conveyor 4, Daily Check",
+  "Conveyor 2, Faults and Repairs"
+ ]
+}

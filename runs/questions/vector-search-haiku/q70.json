@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"The manual does not give a gear ratio. It states the gearbox holds 1.4 L of ISO VG 220 synthetic gear oil, changed every 4,000 h.\", \"page\": \"Chocolate Coater, Lubrication\"}",
+ "found": true,
+ "answer": "The manual does not give a gear ratio. It states the gearbox holds 1.4 L of ISO VG 220 synthetic gear oil, changed every 4,000 h.",
+ "pages": [
+  "Chocolate Coater, Lubrication",
+  "Chocolate Coater, Purpose and Main Data",
+  "Chocolate Coater, Daily Checks",
+  "Chocolate Coater, Weekly and Monthly Care",
+  "Chocolate Coater, Wear Parts"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 11.3,
+ "dollars": 0.0005638,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2593,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 90
+ }
+}

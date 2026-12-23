@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 14.0,
+ "dollars": 0.01557,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3648,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 97
+ },
+ "searches": [
+  "Compressor 1 thermostatic expansion valve cartridge part number spare parts list",
+  "Compressor 1 TXV orifice insert replacement part no. parts catalogue",
+  "Compressor 1 temperature control valve element thermostatic valve insert item number"
+ ],
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Compressor 1, Faults and Repairs",
+  "Compressor 1, Oil and Lubrication",
+  "Compressor 2, Spare Parts and Storage",
+  "Conveyor 1, Wear Parts",
+  "Moulder 2, Wear Parts"
+ ]
+}

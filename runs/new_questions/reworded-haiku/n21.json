@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"20 kg test weight\", \"page\": \"Mixer 3, Weekly and Monthly Care\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 23.7,
+ "dollars": 0.0008764,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3585,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 318
+ },
+ "searches": [
+  "Mixer 3 load cell calibration test weight placed on each load cell",
+  "Mixer 3 weigh cell verification known mass per cell",
+  "Mixer 3 scale calibration: test weight value for each load cell"
+ ],
+ "found": true,
+ "answer": "20 kg test weight",
+ "pages": [
+  "Mixer 3, Purpose and Main Data",
+  "Mixer 3, Daily Check",
+  "Mixer 3, Spare Parts and Storage",
+  "Mixer 1, Daily Checks",
+  "Mixer 3, Weekly and Monthly Care"
+ ]
+}

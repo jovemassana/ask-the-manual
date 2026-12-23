@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-haiku-5-5",
+ "seconds": 10.9,
+ "dollars": 0.0005856,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2587,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 136
+ },
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Compressor 1, Spare Parts and Storage",
+  "Compressor 2, Spare Parts and Storage",
+  "Compressor 1, Purpose and Main Data",
+  "Chocolate Coater, Stopping and Making Safe",
+  "Compressor 1, Starting the Compressor"
+ ]
+}

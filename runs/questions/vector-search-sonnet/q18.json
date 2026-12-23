@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Chocolate Coater, Settings and Limits",
+  "Cooling Tunnel 2, Cleaning",
+  "Oven 3, Lubrication",
+  "Mixer 3, Settings and Limits",
+  "Wrapper 1, Settings and Operating Limits"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 9.2,
+ "dollars": 0.010428000000000002,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2586,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

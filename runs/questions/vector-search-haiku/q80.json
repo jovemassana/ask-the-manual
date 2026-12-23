@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Metal Detector, Purpose and Main Data",
+  "Metal Detector, Faults and Repairs",
+  "Metal Detector, Starting the Detector",
+  "Metal Detector, Stopping and Making Safe",
+  "Metal Detector, Settings and Limits"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 16.7,
+ "dollars": 0.0005603,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2548,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 101
+ }
+}

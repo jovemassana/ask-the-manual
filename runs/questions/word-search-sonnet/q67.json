@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Oven 2, Lubrication",
+  "Wrapper 3, Lubrication",
+  "Conveyor 2, Starting the Conveyor",
+  "Cooling Tunnel 1, Lubrication",
+  "Mixer 3, Daily Check"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 18.3,
+ "dollars": 0.010208,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2531,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

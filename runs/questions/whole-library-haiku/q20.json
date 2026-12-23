@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"ISO VG 68 chain oil\", \"page\": \"Wrapper 1, Lubrication\"}",
+ "found": true,
+ "answer": "ISO VG 68 chain oil",
+ "pages": "all",
+ "model": "claude-haiku-5-5",
+ "seconds": 9.0,
+ "dollars": 0.00109079,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 871,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 197
+ }
+}

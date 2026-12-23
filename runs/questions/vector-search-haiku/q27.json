@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"3.5 mm\", \"page\": \"Compressor 2, Wear Parts\"}",
+ "found": true,
+ "answer": "3.5 mm",
+ "pages": [
+  "Compressor 2, Purpose and Main Data",
+  "Compressor 2, Wear Parts",
+  "Compressor 1, Purpose and Main Data",
+  "Compressor 2, Stopping and Making Safe",
+  "Compressor 1, Stopping and Making Safe"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 8.5,
+ "dollars": 0.0005709,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2756,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 39
+ }
+}

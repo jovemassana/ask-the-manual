@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"no more than 5 bar\", \"page\": \"Conveyor 1, Cleaning\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 8.6,
+ "dollars": 0.00110209,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 880,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 216
+ },
+ "found": true,
+ "answer": "no more than 5 bar",
+ "pages": "all"
+}

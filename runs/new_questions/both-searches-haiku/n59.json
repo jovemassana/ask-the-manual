@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-haiku-5-5",
+ "seconds": 8.3,
+ "dollars": 0.0005777,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2710,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 71
+ },
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Compressor 1, Faults and Repairs",
+  "Cooling Tunnel 2, Wear Parts",
+  "Compressor 1, Starting the Compressor",
+  "Conveyor 1, Wear Parts",
+  "Cooling Tunnel 1, Wear Parts"
+ ]
+}

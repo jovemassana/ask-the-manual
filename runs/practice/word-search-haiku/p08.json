@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Oven 2, Daily Checks",
+  "Moulder 1, Settings and Limits",
+  "Oven 2, Settings and Limits",
+  "Pallet Wrapper, Starting the Wrapper",
+  "Oven 2, Wear Parts"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 11.7,
+ "dollars": 0.0004954,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2456,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

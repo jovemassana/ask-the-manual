@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Oven 2, Purpose and Main Data",
+  "Oven 3, Purpose and Main Data",
+  "Oven 1, Purpose and Main Data",
+  "Oven 3, Lubrication",
+  "Oven 1, Lubrication"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 13.0,
+ "dollars": 0.0005973,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2658,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 131
+ }
+}

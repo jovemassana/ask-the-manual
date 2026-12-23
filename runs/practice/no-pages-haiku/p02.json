@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"Bowl not locked\", \"page\": \"\"}",
+ "found": true,
+ "answer": "Bowl not locked",
+ "pages": [],
+ "model": "claude-haiku-5-5",
+ "seconds": 10.8,
+ "dollars": 0.0002093,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 978,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 27
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"M3-DP-015\", \"page\": \"Mixer 3, Wear Parts\"}",
+ "found": true,
+ "answer": "M3-DP-015",
+ "pages": [
+  "Mixer 3, Stopping and Making Safe",
+  "Mixer 3, Purpose and Main Data",
+  "Mixer 3, Wear Parts",
+  "Mixer 3, Spare Parts and Storage",
+  "Mixer 3, Starting the Mixer"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 9.7,
+ "dollars": 0.0005332,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2565,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 40
+ }
+}

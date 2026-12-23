@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"synthetic gear oil ISO VG 220, 1.2 L\", \"page\": \"Wrapper 2, Lubrication\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 19.3,
+ "dollars": 0.0007800999999999999,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3616,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 113
+ },
+ "searches": [
+  "jaw head gearbox oil",
+  "jaw crusher gearbox lubricant grade",
+  "Wrapper 2 jaw head reducer gear oil viscosity"
+ ],
+ "found": true,
+ "answer": "synthetic gear oil ISO VG 220, 1.2 L",
+ "pages": [
+  "Wrapper 2, Lubrication",
+  "Wrapper 3, Lubrication",
+  "Metal Detector, Lubrication",
+  "Wrapper 1, Lubrication",
+  "Wrapper 2, Weekly and Monthly Care"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"50 mm\", \"page\": \"Mixer 1, Daily Checks\"}",
+ "found": true,
+ "answer": "50 mm",
+ "pages": "all",
+ "model": "claude-sonnet-5-5",
+ "seconds": 9.2,
+ "dollars": 0.0120169,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 866,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 37
+ }
+}

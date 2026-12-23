@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"5 s\", \"page\": \"Mixer 2, Starting the Mixer\"}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 12.5,
+ "dollars": 0.015846,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3617,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 137
+ },
+ "searches": [
+  "Mixer 2 speed change restart delay timer after stop before motor can start",
+  "Mixer 2 high/low speed changeover time delay interlock after stopping before drive re-enable",
+  "Mixer 2 inverter/variable frequency drive restart lockout time after shutdown when changing speed"
+ ],
+ "found": true,
+ "answer": "5 s",
+ "pages": [
+  "Mixer 2, Starting the Mixer",
+  "Mixer 2, Settings and Limits",
+  "Mixer 1, Purpose and Main Data",
+  "Mixer 1, Stopping and Making Safe",
+  "Compressor 2, Stopping and Making Safe"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Oven 1, Purpose and Main Data",
+  "Conveyor 4, Daily Check",
+  "Conveyor 3, Purpose and Main Data",
+  "Mixer 1, Faults and Repairs",
+  "Flour Sifter, Starting the Sifter"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 17.1,
+ "dollars": 0.010216000000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2533,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

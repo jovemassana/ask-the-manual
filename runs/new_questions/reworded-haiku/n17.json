@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"0.4 mm\", \"page\": \"Pallet Wrapper, Weekly and Monthly Care, Monthly\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 22.4,
+ "dollars": 0.0008030000000000001,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3688,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 130
+ },
+ "searches": [
+  "Pallet Wrapper lift motor brake air gap specification",
+  "Pallet Wrapper lift motor electromagnetic brake air gap clearance",
+  "Pallet Wrapper lift motor brake gap adjustment value"
+ ],
+ "found": true,
+ "answer": "0.4 mm",
+ "pages": [
+  "Pallet Wrapper, Weekly and Monthly Care",
+  "Pallet Wrapper, Settings and Limits",
+  "Mixer 2, Weekly and Monthly Care",
+  "Pallet Wrapper, Lubrication",
+  "Pallet Wrapper, Stopping and Making Safe"
+ ]
+}

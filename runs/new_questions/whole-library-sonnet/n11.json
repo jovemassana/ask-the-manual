@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"synthetic gear oil ISO VG 220\", \"page\": \"Wrapper 2, Lubrication\"}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 8.3,
+ "dollars": 0.012074900000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 853,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 48
+ },
+ "found": true,
+ "answer": "synthetic gear oil ISO VG 220",
+ "pages": "all"
+}

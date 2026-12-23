@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Moulder 1, Purpose and Main Data",
+  "Moulder 2, Purpose and Main Data",
+  "Moulder 2, Settings and Limits",
+  "Moulder 1, Settings and Limits",
+  "Moulder 1, Starting the Moulder"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 14.3,
+ "dollars": 0.0005889,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2696,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 99
+ }
+}

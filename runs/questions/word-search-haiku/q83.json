@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Cooling Tunnel 2, Weekly and Monthly Care",
+  "Compressor 2, Wear Parts",
+  "Cooling Tunnel 1, Faults and Repairs",
+  "Cooling Tunnel 1, Spare Parts and Storage",
+  "Cooling Tunnel 1, Weekly and Monthly Care"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 11.4,
+ "dollars": 0.0006149,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2721,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 141
+ }
+}

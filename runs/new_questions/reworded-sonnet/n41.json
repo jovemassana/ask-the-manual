@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"E101\", \"page\": \"Carton Erector, Faults and Repairs\"}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 15.9,
+ "dollars": 0.015452,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3511,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 140
+ },
+ "searches": [
+  "Carton Erector fault code blank pick-up failure vacuum cups not picking blank from magazine",
+  "Carton Erector alarm list vacuum not reached at suction cups blank feed error",
+  "Carton Erector troubleshooting no blank detected pick-up vacuum cups carton magazine fault message"
+ ],
+ "found": true,
+ "answer": "E101",
+ "pages": [
+  "Carton Erector, Purpose and Main Data",
+  "Carton Erector, Lubrication",
+  "Carton Erector, Daily Checks",
+  "Carton Erector, Stopping and Making Safe",
+  "Carton Erector, Faults and Repairs"
+ ]
+}

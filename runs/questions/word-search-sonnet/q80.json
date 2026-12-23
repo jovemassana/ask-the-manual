@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Metal Detector, Purpose and Main Data",
+  "Metal Detector, Stopping and Making Safe",
+  "Metal Detector, Starting the Detector",
+  "Wrapper 2, Purpose and Main Data",
+  "Wrapper 3, Purpose and Main Data"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 13.6,
+ "dollars": 0.010480000000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2599,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

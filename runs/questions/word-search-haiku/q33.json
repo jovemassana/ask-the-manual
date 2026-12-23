@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Conveyor 2, Stopping and Making Safe",
+  "Wrapper 1, Stopping and Making Safe",
+  "Wrapper 3, Stopping and Making Safe",
+  "Compressor 2, Stopping and Making Safe",
+  "Cooling Tunnel 2, Stopping and Making Safe"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 13.1,
+ "dollars": 0.0005603,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2548,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 101
+ }
+}

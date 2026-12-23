@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"90 packs per minute\", \"page\": \"Wrapper 1, Settings and Operating Limits\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 17.7,
+ "dollars": 0.0008742000000000001,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3619,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 300
+ },
+ "searches": [
+  "Wrapper 1 maximum speed packs longer than 200 mm",
+  "Wrapper 1 max line speed long pack length over 200 mm",
+  "Wrapper 1 rated speed product length above 200 mm"
+ ],
+ "found": true,
+ "answer": "90 packs per minute",
+ "pages": [
+  "Wrapper 1, Settings and Operating Limits",
+  "Wrapper 2, Purpose and Main Data",
+  "Wrapper 1, Machine Overview and Main Data",
+  "Pallet Wrapper, Purpose and Main Data",
+  "Wrapper 3, Settings and Limits"
+ ]
+}

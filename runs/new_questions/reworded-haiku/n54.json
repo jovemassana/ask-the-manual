@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-haiku-5-5",
+ "seconds": 12.2,
+ "dollars": 0.0007593000000000001,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3612,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 73
+ },
+ "searches": [
+  "Metal Detector conveyor belt height from floor",
+  "Metal detector infeed/discharge conveyor elevation mm",
+  "Metal detector belt height above ground level, machine dimensions"
+ ],
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Metal Detector, Purpose and Main Data",
+  "Wrapper 1, Machine Overview and Main Data",
+  "Metal Detector, Cleaning",
+  "Metal Detector, Spare Parts and Storage",
+  "Wrapper 3, Purpose and Main Data"
+ ]
+}

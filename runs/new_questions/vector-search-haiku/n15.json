@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"CT2-1045\", \"page\": \"Cooling Tunnel 2, Wear Parts\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 10.6,
+ "dollars": 0.0006165,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2719,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 145
+ },
+ "found": true,
+ "answer": "CT2-1045",
+ "pages": [
+  "Cooling Tunnel 1, Wear Parts",
+  "Cooling Tunnel 1, Settings and Limits",
+  "Cooling Tunnel 2, Wear Parts",
+  "Cooling Tunnel 1, Checks Before Start",
+  "Cooling Tunnel 1, Faults and Repairs"
+ ]
+}

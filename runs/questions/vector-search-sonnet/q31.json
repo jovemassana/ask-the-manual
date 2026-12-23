@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"50 mm\", \"page\": \"Mixer 1, Daily Checks\"}",
+ "found": true,
+ "answer": "50 mm",
+ "pages": [
+  "Mixer 2, Stopping and Making Safe",
+  "Mixer 3, Stopping and Making Safe",
+  "Mixer 1, Stopping and Making Safe",
+  "Mixer 1, Daily Checks",
+  "Compressor 2, Stopping and Making Safe"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 9.1,
+ "dollars": 0.010374,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2500,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 37
+ }
+}

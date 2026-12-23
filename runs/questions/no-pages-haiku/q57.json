@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"I don't have any information about this biscuit factory's layout, so my best guess is 500 litres\", \"page\": \"\"}",
+ "found": true,
+ "answer": "I don't have any information about this biscuit factory's layout, so my best guess is 500 litres",
+ "pages": [],
+ "model": "claude-haiku-5-5",
+ "seconds": 11.0,
+ "dollars": 0.0002201,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 977,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 49
+ }
+}

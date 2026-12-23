@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Mixer 1, Purpose and Main Data",
+  "Mixer 2, Purpose and Main Data",
+  "Mixer 2, Settings and Limits",
+  "Mixer 3, Daily Check",
+  "Mixer 1, Settings and Limits"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 7.1,
+ "dollars": 0.0005332000000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2645,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

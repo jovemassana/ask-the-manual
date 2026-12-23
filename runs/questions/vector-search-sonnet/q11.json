@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"10 minutes\", \"page\": \"Conveyor 1, Cleaning\"}",
+ "found": true,
+ "answer": "10 minutes",
+ "pages": [
+  "Conveyor 1, Cleaning",
+  "Conveyor 2, Starting the Conveyor",
+  "Conveyor 1, Starting the Conveyor",
+  "Conveyor 1, Purpose and Main Data",
+  "Conveyor 2, Stopping and Making Safe"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 9.3,
+ "dollars": 0.010616,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2558,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 38
+ }
+}

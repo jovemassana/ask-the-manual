@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"120 s\", \"page\": \"Oven 1, Start-Up\"}",
+ "found": true,
+ "answer": "120 s",
+ "pages": [
+  "Oven 1, Start-Up",
+  "Oven 3, Starting the Oven",
+  "Oven 3, Cleaning",
+  "Oven 3, Faults and Repairs",
+  "Oven 2, Stopping and Making Safe"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 9.3,
+ "dollars": 0.010044,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2425,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 34
+ }
+}

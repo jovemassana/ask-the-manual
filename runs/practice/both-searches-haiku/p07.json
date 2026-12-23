@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"45 bar\", \"page\": \"Oven 3, Weekly and Monthly Care\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 10.0,
+ "dollars": 0.0005797,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2385,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 205
+ },
+ "found": true,
+ "answer": "45 bar",
+ "pages": [
+  "Oven 3, Purpose and Main Data",
+  "Oven 2, Daily Checks",
+  "Oven 1, Daily Checks",
+  "Oven 3, Weekly and Monthly Care",
+  "Flour Sifter, Daily Checks"
+ ]
+}

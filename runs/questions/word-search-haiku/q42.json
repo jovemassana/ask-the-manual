@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Metal Detector, Stopping and Making Safe",
+  "Cooling Tunnel 2, Purpose and Main Data",
+  "Chocolate Coater, Stopping and Making Safe",
+  "Pallet Wrapper, Starting the Wrapper",
+  "Compressor 2, Starting the Compressor"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 12.1,
+ "dollars": 0.0005978,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2608,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 152
+ }
+}

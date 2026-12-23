@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"82 mm\", \"page\": \"Cooling Tunnel 1, Weekly and Monthly Care\"}",
+ "found": true,
+ "answer": "82 mm",
+ "pages": [
+  "Cooling Tunnel 1, Weekly and Monthly Care",
+  "Conveyor 1, Belt Tension, Tracking and Limits",
+  "Cooling Tunnel 1, Checks Before Start",
+  "Cooling Tunnel 1, Wear Parts",
+  "Cooling Tunnel 1, Faults and Repairs"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 9.3,
+ "dollars": 0.0005696999999999999,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2730,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 47
+ }
+}

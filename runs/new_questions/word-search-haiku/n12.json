@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"100 mm\", \"page\": \"Metal Detector, Spare Parts and Storage\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 8.5,
+ "dollars": 0.0006098000000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2563,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 194
+ },
+ "found": true,
+ "answer": "100 mm",
+ "pages": [
+  "Metal Detector, Spare Parts and Storage",
+  "Chocolate Coater, Spare Parts and Storage",
+  "Wrapper 2, Purpose and Main Data",
+  "Wrapper 3, Purpose and Main Data",
+  "Cooling Tunnel 2, Spare Parts and Storage"
+ ]
+}

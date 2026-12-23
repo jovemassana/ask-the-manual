@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"45 N·m\", \"page\": \"Conveyor 2, Weekly and Monthly Care\"}",
+ "found": true,
+ "answer": "45 N·m",
+ "pages": [
+  "Conveyor 2, Weekly and Monthly Care",
+  "Conveyor 1, Weekly and Monthly Care",
+  "Conveyor 4, Lubrication",
+  "Conveyor 2, Lubrication",
+  "Conveyor 3, Gearbox and Bearing Lubrication"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 10.5,
+ "dollars": 0.0005524000000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2651,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 44
+ }
+}

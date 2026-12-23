@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 12.7,
+ "dollars": 0.010824,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2685,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ },
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Wrapper 2, Purpose and Main Data",
+  "Wrapper 3, Purpose and Main Data",
+  "Metal Detector, Settings and Limits",
+  "Metal Detector, Faults and Repairs",
+  "Compressor 2, Weekly and Monthly Care"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"85 N·m\", \"page\": \"Conveyor 2, Weekly and Monthly Care\"}",
+ "found": true,
+ "answer": "85 N·m",
+ "pages": [
+  "Oven 2, Weekly and Monthly Care",
+  "Conveyor 1, Weekly and Monthly Care",
+  "Mixer 1, Weekly and Monthly Care",
+  "Conveyor 2, Weekly and Monthly Care",
+  "Moulder 1, Weekly and Monthly Care"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 8.9,
+ "dollars": 0.010996,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2638,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 44
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"below 80 °C\", \"page\": \"Oven 3, Stopping and Making Safe\"}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 14.1,
+ "dollars": 0.015992,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3541,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 182
+ },
+ "searches": [
+  "Oven 3 wire mesh conveyor belt outfeed temperature before stopping belt drive and cooling fans after production shutdown",
+  "Oven 3 shutdown procedure cool-down: minimum belt temperature before switching off conveyor drive and exhaust/circulation fans",
+  "Oven 3 band oven end of production cooling down belt discharge end temperature below which drive motor and blowers may be stopped"
+ ],
+ "found": true,
+ "answer": "below 80 °C",
+ "pages": [
+  "Conveyor 2, Stopping and Making Safe",
+  "Oven 1, Shutdown and Making Safe",
+  "Cooling Tunnel 1, Purpose and Main Data",
+  "Oven 3, Stopping and Making Safe",
+  "Oven 3, Purpose and Main Data"
+ ]
+}

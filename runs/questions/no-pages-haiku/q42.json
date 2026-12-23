@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": false, \"answer\": \"Best guess: 10 minutes. Confirm with a meter that the DC bus reads below 30 V before opening the enclosure, since this is an estimate and not from a manual.\", \"page\": \"\"}",
+ "found": false,
+ "answer": "Best guess: 10 minutes. Confirm with a meter that the DC bus reads below 30 V before opening the enclosure, since this is an estimate and not from a manual.",
+ "pages": [],
+ "model": "claude-haiku-5-5",
+ "seconds": 13.9,
+ "dollars": 0.0004337,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 995,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 469
+ }
+}

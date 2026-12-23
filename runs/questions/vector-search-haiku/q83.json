@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Cooling Tunnel 1, Weekly and Monthly Care",
+  "Cooling Tunnel 1, Faults and Repairs",
+  "Cooling Tunnel 1, Wear Parts",
+  "Cooling Tunnel 1, Settings and Limits",
+  "Cooling Tunnel 2, Stopping and Making Safe"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 14.1,
+ "dollars": 0.0005506,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2732,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

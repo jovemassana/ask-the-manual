@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"2 mm, stainless steel woven mesh\", \"page\": \"Flour Sifter, Purpose and Main Data\"}",
+ "found": true,
+ "answer": "2 mm, stainless steel woven mesh",
+ "pages": [
+  "Flour Sifter, Purpose and Main Data",
+  "Flour Sifter, Starting the Sifter",
+  "Flour Sifter, Wear Parts",
+  "Conveyor 1, Purpose and Main Data",
+  "Conveyor 2, Purpose and Main Data"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 8.8,
+ "dollars": 0.011424,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2725,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 52
+ }
+}

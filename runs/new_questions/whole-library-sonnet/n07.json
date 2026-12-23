@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"no more than 5 bar\", \"page\": \"Conveyor 1, Cleaning\"}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 9.7,
+ "dollars": 0.012024900000000002,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 858,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 41
+ },
+ "found": true,
+ "answer": "no more than 5 bar",
+ "pages": "all"
+}

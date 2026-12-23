@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"500 mm\", \"page\": \"Mixer 2, Cleaning\"}",
+ "found": true,
+ "answer": "500 mm",
+ "pages": "all",
+ "model": "claude-haiku-5-5",
+ "seconds": 11.3,
+ "dollars": 0.00110029,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 886,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 210
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Wrapper 2, Settings and Limits",
+  "Metal Detector, Settings and Limits",
+  "Wrapper 3, Settings and Limits",
+  "Cooling Tunnel 1, Settings and Limits",
+  "Pallet Wrapper, Settings and Limits"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 14.8,
+ "dollars": 0.01042,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2584,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

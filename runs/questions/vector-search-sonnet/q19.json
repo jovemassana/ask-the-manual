@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"300 kHz\", \"page\": \"Metal Detector, Purpose and Main Data\"}",
+ "found": true,
+ "answer": "300 kHz",
+ "pages": [
+  "Metal Detector, Purpose and Main Data",
+  "Metal Detector, Settings and Limits",
+  "Metal Detector, Weekly and Monthly Care",
+  "Metal Detector, Lubrication",
+  "Carton Erector, Weekly and Monthly Care"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 9.6,
+ "dollars": 0.010794,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2595,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 41
+ }
+}

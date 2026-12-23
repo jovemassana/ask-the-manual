@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Mixer 2, Settings and Limits",
+  "Mixer 1, Lubrication",
+  "Oven 2, Lubrication",
+  "Mixer 3, Settings and Limits",
+  "Mixer 2, Faults and Repairs"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 9.4,
+ "dollars": 0.010828,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2686,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

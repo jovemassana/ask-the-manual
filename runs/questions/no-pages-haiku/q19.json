@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"50 kHz\", \"page\": \"\"}",
+ "found": true,
+ "answer": "50 kHz",
+ "pages": [],
+ "model": "claude-haiku-5-5",
+ "seconds": 10.3,
+ "dollars": 0.00030070000000000004,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 970,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 213
+ }
+}

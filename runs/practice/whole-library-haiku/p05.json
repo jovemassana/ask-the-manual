@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"W2-306\", \"page\": \"Wrapper 2, Wear Parts\"}",
+ "found": true,
+ "answer": "W2-306",
+ "pages": "all",
+ "model": "claude-haiku-5-5",
+ "seconds": 12.6,
+ "dollars": 0.00101109,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 870,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 38
+ }
+}

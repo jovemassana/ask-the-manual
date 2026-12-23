@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"below 80 °C\", \"page\": \"Oven 3, Stopping and Making Safe\"}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 8.0,
+ "dollars": 0.012086900000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 871,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 42
+ },
+ "found": true,
+ "answer": "below 80 °C",
+ "pages": "all"
+}

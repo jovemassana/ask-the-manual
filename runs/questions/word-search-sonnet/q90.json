@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Carton Erector, Faults and Repairs",
+  "Carton Erector, Spare Parts and Storage",
+  "Carton Erector, Starting the Machine",
+  "Carton Erector, Wear Parts",
+  "Carton Erector, Settings and Limits"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 11.7,
+ "dollars": 0.010528,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2506,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 50
+ }
+}

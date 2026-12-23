@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Compressor 1, Starting the Compressor",
+  "Compressor 2, Settings and Limits",
+  "Compressor 1, Pressure and Temperature Settings",
+  "Conveyor 1, Belt Tension, Tracking and Limits",
+  "Conveyor 2, Starting the Conveyor"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 14.3,
+ "dollars": 0.010548,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2616,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

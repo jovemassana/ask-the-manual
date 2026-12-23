@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"210 Nm\", \"page\": \"Oven 2, Weekly and Monthly Care\"}",
+ "found": true,
+ "answer": "210 Nm",
+ "pages": "all",
+ "model": "claude-haiku-5-5",
+ "seconds": 15.2,
+ "dollars": 0.00108379,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 876,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 181
+ }
+}

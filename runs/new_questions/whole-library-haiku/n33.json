@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"30 minutes\", \"page\": \"Wrapper 3, Cleaning\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 11.6,
+ "dollars": 0.00111679,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 881,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 245
+ },
+ "found": true,
+ "answer": "30 minutes",
+ "pages": "all"
+}

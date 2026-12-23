@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"20 kg\", \"page\": \"Chocolate Coater, Cleaning\"}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 10.2,
+ "dollars": 0.012002900000000002,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 860,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 38
+ },
+ "found": true,
+ "answer": "20 kg",
+ "pages": "all"
+}

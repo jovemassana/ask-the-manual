@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"3.5 mm\", \"page\": \"Compressor 2, Wear Parts\"}",
+ "found": true,
+ "answer": "3.5 mm",
+ "pages": [
+  "Compressor 2, Wear Parts",
+  "Mixer 2, Weekly and Monthly Care",
+  "Conveyor 3, Settings and Limits",
+  "Chocolate Coater, Faults and Repairs",
+  "Carton Erector, Settings and Limits"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 11.1,
+ "dollars": 0.0006354000000000002,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2831,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 138
+ }
+}

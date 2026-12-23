@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-haiku-5-5",
+ "seconds": 14.0,
+ "dollars": 0.0008517,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3529,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 291
+ },
+ "searches": [
+  "Wrapper 1 spare parts shelf life elastomer seals O-rings storage",
+  "Wrapper 1 gaskets diaphragms rubber components maximum storage period expiry date",
+  "Wrapper 1 spares stock rotation use-by date age limit installation"
+ ],
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Wrapper 1, Spare Parts and Storage",
+  "Pallet Wrapper, Spare Parts and Storage",
+  "Conveyor 4, Spare Parts and Storage",
+  "Flour Sifter, Spare Parts and Storage",
+  "Wrapper 2, Spare Parts and Storage"
+ ]
+}

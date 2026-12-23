@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-haiku-5-5",
+ "seconds": 12.8,
+ "dollars": 0.0007543000000000001,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3537,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 93
+ },
+ "searches": [
+  "IP rating jaw servo motor Wrapper 2",
+  "ingress protection enclosure rating jaw drive servo Wrapper 2",
+  "IP code degree of protection jaw servo motor Wrapper 2 biscuit wrapping machine"
+ ],
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Wrapper 2, Weekly and Monthly Care",
+  "Wrapper 2, Faults and Repairs",
+  "Wrapper 2, Stopping and Making Safe",
+  "Wrapper 3, Lubrication",
+  "Wrapper 3, Spare Parts and Storage"
+ ]
+}

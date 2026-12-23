@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"0.05 mm\", \"page\": \"Wrapper 2, Settings and Limits\"}",
+ "model": "claude-haiku-5-5",
+ "seconds": 18.2,
+ "dollars": 0.0008335,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3688,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 191
+ },
+ "searches": [
+  "Wrapper 2 blade-to-bar clearance setting",
+  "Wrapper 2 knife-to-anvil gap adjustment",
+  "Wrapper 2 cutter-to-counter-blade gap specification"
+ ],
+ "found": true,
+ "answer": "0.05 mm",
+ "pages": [
+  "Conveyor 3, Settings and Limits",
+  "Wrapper 2, Settings and Limits",
+  "Wrapper 1, Daily Checks",
+  "Moulder 2, Settings and Limits",
+  "Pallet Wrapper, Settings and Limits"
+ ]
+}

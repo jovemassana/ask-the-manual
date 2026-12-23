@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"below 60 % RH\", \"page\": \"Cooling Tunnel 2, Settings and Limits\"}",
+ "found": true,
+ "answer": "below 60 % RH",
+ "pages": "all",
+ "model": "claude-haiku-5-5",
+ "seconds": 11.1,
+ "dollars": 0.00101629,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 876,
+  "cache_read_input_tokens": 81789,
+  "output_tokens": 46
+ }
+}

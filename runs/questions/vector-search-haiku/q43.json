@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"5 s\", \"page\": \"Conveyor 1, Starting the Conveyor\"}",
+ "found": true,
+ "answer": "5 s",
+ "pages": [
+  "Conveyor 3, Starting the Conveyor",
+  "Conveyor 4, Monthly Care",
+  "Conveyor 4, Settings and Limits",
+  "Conveyor 1, Starting the Conveyor",
+  "Conveyor 2, Faults and Repairs"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 9.2,
+ "dollars": 0.0005645,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2479,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 137
+ }
+}

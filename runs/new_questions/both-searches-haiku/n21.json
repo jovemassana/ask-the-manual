@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-haiku-5-5",
+ "seconds": 10.0,
+ "dollars": 0.00054,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2679,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ },
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Mixer 3, Purpose and Main Data",
+  "Oven 3, Daily Checks",
+  "Mixer 3, Daily Check",
+  "Mixer 1, Purpose and Main Data",
+  "Mixer 2, Purpose and Main Data"
+ ]
+}

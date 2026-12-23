@@ -1,0 +1,15 @@
+{
+ "reply": "{\"found\": false, \"answer\": \"ISO VG 220 mineral gear oil\", \"page\": \"\"}",
+ "found": false,
+ "answer": "ISO VG 220 mineral gear oil",
+ "pages": [],
+ "model": "claude-haiku-5-5",
+ "seconds": 13.9,
+ "dollars": 0.0003362,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 980,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 280
+ }
+}

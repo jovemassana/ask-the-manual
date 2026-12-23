@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Mixer 2, Settings and Limits",
+  "Mixer 1, Purpose and Main Data",
+  "Mixer 1, Settings and Limits",
+  "Mixer 2, Purpose and Main Data",
+  "Flour Sifter, Spare Parts and Storage"
+ ],
+ "model": "claude-sonnet-5-5",
+ "seconds": 9.1,
+ "dollars": 0.010744,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2665,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8
+ }
+}

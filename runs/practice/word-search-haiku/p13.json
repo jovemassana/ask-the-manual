@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Compressor 2, Purpose and Main Data",
+  "Compressor 1, Daily Checks",
+  "Compressor 1, Starting the Compressor",
+  "Compressor 2, Daily Checks",
+  "Compressor 2, Starting the Compressor"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 10.5,
+ "dollars": 0.0005713000000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2553,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 121
+ }
+}

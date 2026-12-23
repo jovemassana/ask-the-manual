@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": true, \"answer\": \"120 N·m\", \"page\": \"Mixer 1, Weekly and Monthly Care, Monthly tasks\"}",
+ "found": true,
+ "answer": "120 N·m",
+ "pages": [
+  "Mixer 1, Weekly and Monthly Care",
+  "Mixer 1, Daily Checks",
+  "Mixer 1, Wear Parts",
+  "Conveyor 1, Weekly and Monthly Care",
+  "Carton Erector, Lubrication"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 10.5,
+ "dollars": 0.0005531000000000001,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2637,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 51
+ }
+}

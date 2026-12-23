@@ -1,0 +1,26 @@
+{
+ "reply": "{\"found\": false}",
+ "model": "claude-sonnet-5-5",
+ "seconds": 15.9,
+ "dollars": 0.015104,
+ "tokens": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3469,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 122
+ },
+ "searches": [
+  "Compressor 2 variable frequency drive DC bus capacitor discharge time after disconnecting mains power",
+  "Compressor 2 inverter warning wait time before servicing residual voltage capacitors discharge minutes",
+  "Compressor 2 frequency converter dangerous voltage DC link remains after power off waiting period before opening cover"
+ ],
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Moulder 2, Stopping and Making Safe",
+  "Wrapper 2, Stopping and Making Safe",
+  "Metal Detector, Stopping and Making Safe",
+  "Wrapper 3, Stopping and Making Safe",
+  "Compressor 2, Starting the Compressor"
+ ]
+}

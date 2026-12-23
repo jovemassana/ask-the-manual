@@ -1,0 +1,21 @@
+{
+ "reply": "{\"found\": false}",
+ "found": false,
+ "answer": "",
+ "pages": [
+  "Oven 2, Daily Checks",
+  "Flour Sifter, Daily Checks",
+  "Conveyor 2, Daily Checks",
+  "Carton Erector, Daily Checks",
+  "Oven 2, Settings and Limits"
+ ],
+ "model": "claude-haiku-5-5",
+ "seconds": 12.6,
+ "dollars": 0.0005237,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2365,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 101
+ }
+}
