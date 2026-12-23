@@ -79,7 +79,7 @@ We also wrote down a rule for the verdict, and it was a bad one: it could say "y
 - Different AIs did the different jobs. Fresh chats of Claude Opus wrote the manuals. Gemini 4, from another company, wrote the questions and answers from the manuals, without knowing how we would search. The two requests are in [question_request.txt](question_request.txt) and [new_question_request.txt](new_question_request.txt).
 - A program checked that every answer stands word for word in the section it names. A fresh Claude chat then answered all 150 questions without the key, with only the right manual open. It agreed on 148. In the other two it named the same oil and added the amount.
 - Programs and questions were frozen before the first run. After it we changed how the results are counted and added the two repairs. The three ways above stayed the same.
-- A program marks the answers, and it is strict: "ISO VG 220, 1.4 L" fails when the key says "ISO VG 220". So a second reader, Claude Opus 5.5, marked every value that was given, without knowing which way or which AI gave it. The tables use its marks. `python mark.py report` shows both: for one way and one AI they differ by 3 answers at most.
+- A program marks the answers, and it is strict: "ISO VG 220, 1.4 L" fails when the key says "ISO VG 220". So a second reader, Claude Opus 5.5, marked every value that was given, without knowing which way or which AI gave it. The tables use its marks. `python mark.py report` shows both: for one way and one AI they differ by 3 answers at most. Claude also gave the answers, so Gemini marked the 175 different ones again, just as blind. It gave the same mark every time (`gemini_reader.json` in each folder of [runs](runs)).
 - One reply could not be read and counts as wrong: the small AI wrote 10 A and then corrected itself to the right 56 A.
 - Another AI recounted this page from the saved answers before we published it. It found the counts right and eleven things we had described badly, the costs above all. They are repaired.
 
@@ -91,7 +91,7 @@ We also wrote down a rule for the verdict, and it was a bad one: it could say "y
 - Half of the questions avoid the words of the manual on purpose, and an AI wrote them, not a mechanic. If your people use the exact names, word search does much better than here.
 - We tested one small search model ([bge-small-en-v1.5](https://huggingface.co/BAAI/bge-small-en-v1.5)). A bigger one may find more.
 - One run per question. Do not read anything into differences of a few answers.
-- Claude wrote the manuals and Claude answered the questions. Another company's AI may do better or worse.
+- Claude wrote the manuals and Claude answered the questions. Another company's AI may do better or worse. No person outside has checked this test yet.
 
 ## Try it yourself
 
