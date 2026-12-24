@@ -1,8 +1,8 @@
-# ask-the-manual
+# rag-or-not
 
-[![tests](https://github.com/jovemassana/ask-the-manual/actions/workflows/tests.yml/badge.svg)](https://github.com/jovemassana/ask-the-manual/actions/workflows/tests.yml)
+[![tests](https://github.com/jovemassana/rag-or-not/actions/workflows/tests.yml/badge.svg)](https://github.com/jovemassana/rag-or-not/actions/workflows/tests.yml)
 
-**Do you need a vector database to chat with your documents? We asked 24 machine manuals 150 questions to find out.**
+**RAG or not? For 24 manuals: not. A bigger AI that read everything got 102 of 102 right, vector search 78.**
 
 You want an AI that answers from your own documents. Most guides start with a vector database: a search that compares meaning instead of words. Two simpler ways exist. Let the AI read everything, or search for plain words.
 
